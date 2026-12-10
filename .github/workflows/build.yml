@@ -1,0 +1,61 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - run: go vet ./...
+      - run: go test ./...
+      - run: GOOS=windows go vet ./...
+      - name: End-to-end test against Pebble
+        run: test/e2e/run.sh
+
+  windows:
+    runs-on: windows-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - name: Check deploy scripts parse
+        shell: powershell
+        run: |
+          $failed = $false
+          foreach ($f in Get-ChildItem internal/deploy/scripts/*.ps1) {
+            $errs = $null
+            [System.Management.Automation.Language.Parser]::ParseFile($f.FullName, [ref]$null, [ref]$errs) | Out-Null
+            if ($errs) { $failed = $true; $errs | ForEach-Object { Write-Error "$($f.Name): $_" } }
+          }
+          if ($failed) { exit 1 }
+      - name: Test (Windows, includes DPAPI)
+        run: go test ./...
+      - name: Build
+        shell: bash
+        run: |
+          VERSION=${GITHUB_REF_NAME#v}
+          [[ "$GITHUB_REF" == refs/tags/* ]] || VERSION="0.1.0-${GITHUB_SHA::7}"
+          sed -i "s/^var version = .*/var version = \"$VERSION\"/" main.go
+          go build -trimpath -ldflags "-s -w" -o dist/certsmith.exe .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: certsmith-windows-amd64
+          path: dist/certsmith.exe
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/certsmith.exe

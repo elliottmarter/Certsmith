@@ -1,0 +1,6826 @@
+[
+ {
+  "code": "onecloudru",
+  "name": "1cloud.ru",
+  "url": "https://1cloud.ru/",
+  "credentials": [
+   {
+    "key": "ONECLOUDRU_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ONECLOUDRU_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ONECLOUDRU_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ONECLOUDRU_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "ONECLOUDRU_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "com35",
+  "name": "35.com/三五互联",
+  "url": "https://www.35.cn/",
+  "credentials": [
+   {
+    "key": "COM35_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "COM35_USERNAME",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "COM35_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "COM35_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "COM35_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "COM35_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "active24",
+  "name": "Active24",
+  "url": "https://www.active24.cz",
+  "credentials": [
+   {
+    "key": "ACTIVE24_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "ACTIVE24_SECRET",
+    "description": "Secret"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ACTIVE24_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ACTIVE24_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ACTIVE24_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "ACTIVE24_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "edgedns",
+  "name": "Akamai EdgeDNS",
+  "url": "https://www.akamai.com/us/en/products/security/edge-dns.jsp",
+  "credentials": [
+   {
+    "key": "AKAMAI_ACCESS_TOKEN",
+    "description": "Access token, managed by the Akamai EdgeGrid client"
+   },
+   {
+    "key": "AKAMAI_CLIENT_SECRET",
+    "description": "Client secret, managed by the Akamai EdgeGrid client"
+   },
+   {
+    "key": "AKAMAI_CLIENT_TOKEN",
+    "description": "Client token, managed by the Akamai EdgeGrid client"
+   },
+   {
+    "key": "AKAMAI_EDGERC",
+    "description": "Path to the .edgerc file, managed by the Akamai EdgeGrid client"
+   },
+   {
+    "key": "AKAMAI_EDGERC_SECTION",
+    "description": "Configuration section, managed by the Akamai EdgeGrid client"
+   },
+   {
+    "key": "AKAMAI_HOST",
+    "description": "API host, managed by the Akamai EdgeGrid client"
+   }
+  ],
+  "additional": [
+   {
+    "key": "AKAMAI_ACCOUNT_SWITCH_KEY",
+    "description": "Target account ID when the DNS zone and credentials belong to different accounts"
+   },
+   {
+    "key": "AKAMAI_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 15)"
+   },
+   {
+    "key": "AKAMAI_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 180)"
+   },
+   {
+    "key": "AKAMAI_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "alidns",
+  "name": "Alibaba Cloud DNS",
+  "url": "https://www.alibabacloud.com/product/dns",
+  "credentials": [
+   {
+    "key": "ALICLOUD_ACCESS_KEY",
+    "description": "Access key ID"
+   },
+   {
+    "key": "ALICLOUD_RAM_ROLE",
+    "description": "Your instance RAM role (https://www.alibabacloud.com/help/en/ecs/user-guide/attach-an-instance-ram-role-to-an-ecs-instance)"
+   },
+   {
+    "key": "ALICLOUD_SECRET_KEY",
+    "description": "Access Key secret"
+   },
+   {
+    "key": "ALICLOUD_SECURITY_TOKEN",
+    "description": "STS Security Token (optional)"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ALICLOUD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "ALICLOUD_LINE",
+    "description": "Line (Default: default)"
+   },
+   {
+    "key": "ALICLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ALICLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "ALICLOUD_REGION_ID",
+    "description": "Region ID (Default: cn-hangzhou)"
+   },
+   {
+    "key": "ALICLOUD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "aliesa",
+  "name": "AlibabaCloud ESA",
+  "url": "https://www.alibabacloud.com/en/product/esa",
+  "credentials": [
+   {
+    "key": "ALIESA_ACCESS_KEY",
+    "description": "Access key ID"
+   },
+   {
+    "key": "ALIESA_RAM_ROLE",
+    "description": "Your instance RAM role (https://www.alibabacloud.com/help/en/ecs/user-guide/attach-an-instance-ram-role-to-an-ecs-instance)"
+   },
+   {
+    "key": "ALIESA_SECRET_KEY",
+    "description": "Access Key secret"
+   },
+   {
+    "key": "ALIESA_SECURITY_TOKEN",
+    "description": "STS Security Token (optional)"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ALIESA_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ALIESA_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ALIESA_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "ALIESA_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "allinkl",
+  "name": "all-inkl",
+  "url": "https://all-inkl.com",
+  "credentials": [
+   {
+    "key": "ALL_INKL_LOGIN",
+    "description": "KAS login"
+   },
+   {
+    "key": "ALL_INKL_PASSWORD",
+    "description": "KAS password"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ALL_INKL_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ALL_INKL_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ALL_INKL_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "alwaysdata",
+  "name": "Alwaysdata",
+  "url": "https://alwaysdata.com/",
+  "credentials": [
+   {
+    "key": "ALWAYSDATA_API_KEY",
+    "description": "API Key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ALWAYSDATA_ACCOUNT",
+    "description": "Account name"
+   },
+   {
+    "key": "ALWAYSDATA_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ALWAYSDATA_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ALWAYSDATA_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "ALWAYSDATA_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "lightsail",
+  "name": "Amazon Lightsail",
+  "url": "https://aws.amazon.com/lightsail/",
+  "credentials": [
+   {
+    "key": "AWS_ACCESS_KEY_ID",
+    "description": "Managed by the AWS client. Access key ID (`AWS_ACCESS_KEY_ID_FILE` is not supported, use `AWS_SHARED_CREDENTIALS_FILE` instead)"
+   },
+   {
+    "key": "AWS_SECRET_ACCESS_KEY",
+    "description": "Managed by the AWS client. Secret access key (`AWS_SECRET_ACCESS_KEY_FILE` is not supported, use `AWS_SHARED_CREDENTIALS_FILE` instead)"
+   },
+   {
+    "key": "DNS_ZONE",
+    "description": "Domain name of the DNS zone"
+   }
+  ],
+  "additional": [
+   {
+    "key": "AWS_SHARED_CREDENTIALS_FILE",
+    "description": "Managed by the AWS client. Shared credentials file."
+   },
+   {
+    "key": "LIGHTSAIL_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "LIGHTSAIL_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "route53",
+  "name": "Amazon Route 53",
+  "url": "https://aws.amazon.com/route53/",
+  "credentials": [
+   {
+    "key": "AWS_ACCESS_KEY_ID",
+    "description": "Managed by the AWS client. Access key ID (`AWS_ACCESS_KEY_ID_FILE` is not supported, use `AWS_SHARED_CREDENTIALS_FILE` instead)"
+   },
+   {
+    "key": "AWS_ASSUME_ROLE_ARN",
+    "description": "Managed by the AWS Role ARN (`AWS_ASSUME_ROLE_ARN_FILE` is not supported)"
+   },
+   {
+    "key": "AWS_EXTERNAL_ID",
+    "description": "Managed by STS AssumeRole API operation (`AWS_EXTERNAL_ID_FILE` is not supported)"
+   },
+   {
+    "key": "AWS_HOSTED_ZONE_ID",
+    "description": "Override the hosted zone ID."
+   },
+   {
+    "key": "AWS_PROFILE",
+    "description": "Managed by the AWS client (`AWS_PROFILE_FILE` is not supported)"
+   },
+   {
+    "key": "AWS_REGION",
+    "description": "Managed by the AWS client (`AWS_REGION_FILE` is not supported)"
+   },
+   {
+    "key": "AWS_SDK_LOAD_CONFIG",
+    "description": "Managed by the AWS client. Retrieve the region from the CLI config file (`AWS_SDK_LOAD_CONFIG_FILE` is not supported)"
+   },
+   {
+    "key": "AWS_SECRET_ACCESS_KEY",
+    "description": "Managed by the AWS client. Secret access key (`AWS_SECRET_ACCESS_KEY_FILE` is not supported, use `AWS_SHARED_CREDENTIALS_FILE` instead)"
+   },
+   {
+    "key": "AWS_WAIT_FOR_RECORD_SETS_CHANGED",
+    "description": "Wait for changes to be INSYNC (it can be unstable)"
+   }
+  ],
+  "additional": [
+   {
+    "key": "AWS_MAX_RETRIES",
+    "description": "The number of maximum returns the service will use to make an individual API request"
+   },
+   {
+    "key": "AWS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 4)"
+   },
+   {
+    "key": "AWS_PRIVATE_ZONE",
+    "description": "Set to true to use private zones only (default: use public zones only)"
+   },
+   {
+    "key": "AWS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "AWS_SHARED_CREDENTIALS_FILE",
+    "description": "Managed by the AWS client. Shared credentials file."
+   },
+   {
+    "key": "AWS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 10)"
+   }
+  ]
+ },
+ {
+  "code": "anexia",
+  "name": "Anexia CloudDNS",
+  "url": "https://www.anexia-it.com/",
+  "credentials": [
+   {
+    "key": "ANEXIA_TOKEN",
+    "description": "API token for Anexia Engine"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ANEXIA_API_URL",
+    "description": "API endpoint URL (default: https://engine.anexia-it.com)"
+   },
+   {
+    "key": "ANEXIA_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ANEXIA_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ANEXIA_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   },
+   {
+    "key": "ANEXIA_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "safedns",
+  "name": "ANS SafeDNS",
+  "url": "https://www.ans.co.uk/",
+  "credentials": [
+   {
+    "key": "SAFEDNS_AUTH_TOKEN",
+    "description": "Authentication token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SAFEDNS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "SAFEDNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "SAFEDNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "SAFEDNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "artfiles",
+  "name": "ArtFiles",
+  "url": "https://www.artfiles.de/extras/domains/",
+  "credentials": [
+   {
+    "key": "ARTFILES_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "ARTFILES_USERNAME",
+    "description": "API username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ARTFILES_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ARTFILES_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ARTFILES_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 360)"
+   },
+   {
+    "key": "ARTFILES_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "arvancloud",
+  "name": "ArvanCloud",
+  "url": "https://arvancloud.ir",
+  "credentials": [
+   {
+    "key": "ARVANCLOUD_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ARVANCLOUD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ARVANCLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ARVANCLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "ARVANCLOUD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "auroradns",
+  "name": "Aurora DNS",
+  "url": "https://www.pcextreme.com/dns-health-checks",
+  "credentials": [
+   {
+    "key": "AURORA_API_KEY",
+    "description": "API key or username to used"
+   },
+   {
+    "key": "AURORA_SECRET",
+    "description": "Secret password to be used"
+   }
+  ],
+  "additional": [
+   {
+    "key": "AURORA_ENDPOINT",
+    "description": "API endpoint URL"
+   },
+   {
+    "key": "AURORA_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "AURORA_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "AURORA_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "autodns",
+  "name": "Autodns",
+  "url": "https://www.internetx.com/domains/autodns/",
+  "credentials": [
+   {
+    "key": "AUTODNS_API_PASSWORD",
+    "description": "User Password"
+   },
+   {
+    "key": "AUTODNS_API_USER",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "AUTODNS_CONTEXT",
+    "description": "API context (4 for production, 1 for testing. Defaults to 4)"
+   },
+   {
+    "key": "AUTODNS_ENDPOINT",
+    "description": "API endpoint URL, defaults to https://api.autodns.com/v1/"
+   },
+   {
+    "key": "AUTODNS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "AUTODNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "AUTODNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "AUTODNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "axelname",
+  "name": "Axelname",
+  "url": "https://axelname.ru",
+  "credentials": [
+   {
+    "key": "AXELNAME_NICKNAME",
+    "description": "Account nickname"
+   },
+   {
+    "key": "AXELNAME_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "AXELNAME_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "AXELNAME_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "AXELNAME_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "AXELNAME_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "azion",
+  "name": "Azion",
+  "url": "https://www.azion.com/en/products/edge-dns/",
+  "credentials": [
+   {
+    "key": "AZION_PERSONAL_TOKEN",
+    "description": "Your Azion personal token."
+   }
+  ],
+  "additional": [
+   {
+    "key": "AZION_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "AZION_PAGE_SIZE",
+    "description": "The page size for the API request (Default: 50)"
+   },
+   {
+    "key": "AZION_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "AZION_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "AZION_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "azure",
+  "name": "Azure (deprecated)",
+  "url": "https://azure.microsoft.com/services/dns/",
+  "credentials": [
+   {
+    "key": "AZURE_CLIENT_ID",
+    "description": "Client ID"
+   },
+   {
+    "key": "AZURE_CLIENT_SECRET",
+    "description": "Client secret"
+   },
+   {
+    "key": "AZURE_ENVIRONMENT",
+    "description": "Azure environment, one of: public, usgovernment, german, and china"
+   },
+   {
+    "key": "AZURE_RESOURCE_GROUP",
+    "description": "Resource group"
+   },
+   {
+    "key": "AZURE_SUBSCRIPTION_ID",
+    "description": "Subscription ID"
+   },
+   {
+    "key": "AZURE_TENANT_ID",
+    "description": "Tenant ID"
+   },
+   {
+    "key": "instance metadata service",
+    "description": "If the credentials are **not** set via the environment, then it will attempt to get a bearer token via the [instance metadata service](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/instance-metadata-service)."
+   }
+  ],
+  "additional": [
+   {
+    "key": "AZURE_METADATA_ENDPOINT",
+    "description": "Metadata Service endpoint URL"
+   },
+   {
+    "key": "AZURE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "AZURE_PRIVATE_ZONE",
+    "description": "Set to true to use Azure Private DNS Zones and not public"
+   },
+   {
+    "key": "AZURE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "AZURE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   },
+   {
+    "key": "AZURE_ZONE_NAME",
+    "description": "Zone name to use inside Azure DNS service to add the TXT record in"
+   }
+  ]
+ },
+ {
+  "code": "azuredns",
+  "name": "Azure DNS",
+  "url": "https://azure.microsoft.com/services/dns/",
+  "credentials": [
+   {
+    "key": "AZURE_CLIENT_CERTIFICATE_PATH",
+    "description": "Client certificate path"
+   },
+   {
+    "key": "AZURE_CLIENT_ID",
+    "description": "Client ID"
+   },
+   {
+    "key": "AZURE_CLIENT_SECRET",
+    "description": "Client secret"
+   },
+   {
+    "key": "AZURE_TENANT_ID",
+    "description": "Tenant ID"
+   }
+  ],
+  "additional": [
+   {
+    "key": "AZURE_AUTH_METHOD",
+    "description": "Specify which authentication method to use"
+   },
+   {
+    "key": "AZURE_AUTH_MSI_TIMEOUT",
+    "description": "Managed Identity timeout duration"
+   },
+   {
+    "key": "AZURE_ENVIRONMENT",
+    "description": "Azure environment, one of: public, usgovernment, and china"
+   },
+   {
+    "key": "AZURE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "AZURE_PRIVATE_ZONE",
+    "description": "Set to true to use Azure Private DNS Zones and not public"
+   },
+   {
+    "key": "AZURE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "AZURE_RESOURCE_GROUP",
+    "description": "DNS zone resource group"
+   },
+   {
+    "key": "AZURE_SERVICEDISCOVERY_FILTER",
+    "description": "Advanced ServiceDiscovery filter using Kusto query condition"
+   },
+   {
+    "key": "AZURE_SUBSCRIPTION_ID",
+    "description": "DNS zone subscription ID"
+   },
+   {
+    "key": "AZURE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   },
+   {
+    "key": "AZURE_ZONE_NAME",
+    "description": "Zone name to use inside Azure DNS service to add the TXT record in"
+   }
+  ]
+ },
+ {
+  "code": "baiducloud",
+  "name": "Baidu Cloud",
+  "url": "https://cloud.baidu.com",
+  "credentials": [
+   {
+    "key": "BAIDUCLOUD_ACCESS_KEY_ID",
+    "description": "Access key"
+   },
+   {
+    "key": "BAIDUCLOUD_SECRET_ACCESS_KEY",
+    "description": "Secret access key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "BAIDUCLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "BAIDUCLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "BAIDUCLOUD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "beget",
+  "name": "Beget.com",
+  "url": "https://beget.com/",
+  "credentials": [
+   {
+    "key": "BEGET_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "BEGET_USERNAME",
+    "description": "API username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "BEGET_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "BEGET_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 30)"
+   },
+   {
+    "key": "BEGET_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   },
+   {
+    "key": "BEGET_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "binarylane",
+  "name": "Binary Lane",
+  "url": "https://www.binarylane.com.au/",
+  "credentials": [
+   {
+    "key": "BINARYLANE_API_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "BINARYLANE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "BINARYLANE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "BINARYLANE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "BINARYLANE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "bindman",
+  "name": "Bindman",
+  "url": "https://github.com/labbsr0x/bindman-dns-webhook",
+  "credentials": [
+   {
+    "key": "BINDMAN_MANAGER_ADDRESS",
+    "description": "The server URL, should have scheme, hostname, and port (if required) of the Bindman-DNS Manager server"
+   }
+  ],
+  "additional": [
+   {
+    "key": "BINDMAN_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 60)"
+   },
+   {
+    "key": "BINDMAN_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "BINDMAN_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "bluecat",
+  "name": "Bluecat",
+  "url": "https://www.bluecatnetworks.com",
+  "credentials": [
+   {
+    "key": "BLUECAT_CONFIG_NAME",
+    "description": "Configuration name"
+   },
+   {
+    "key": "BLUECAT_DNS_VIEW",
+    "description": "External DNS View Name"
+   },
+   {
+    "key": "BLUECAT_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "BLUECAT_SERVER_URL",
+    "description": "The server URL, should have scheme, hostname, and port (if required) of the authoritative Bluecat BAM serve"
+   },
+   {
+    "key": "BLUECAT_USER_NAME",
+    "description": "API username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "BLUECAT_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "BLUECAT_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "BLUECAT_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "BLUECAT_SKIP_DEPLOY",
+    "description": "Skip deployements"
+   },
+   {
+    "key": "BLUECAT_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "bluecatv2",
+  "name": "Bluecat v2",
+  "url": "https://www.bluecatnetworks.com",
+  "credentials": [
+   {
+    "key": "BLUECATV2_CONFIG_NAME",
+    "description": "Configuration name"
+   },
+   {
+    "key": "BLUECATV2_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "BLUECATV2_SERVER_URL",
+    "description": "The server URL: it should have a scheme, hostname, and port (if required) of the authoritative Bluecat BAM serve"
+   },
+   {
+    "key": "BLUECATV2_USERNAME",
+    "description": "API username"
+   },
+   {
+    "key": "BLUECATV2_VIEW_NAME",
+    "description": "DNS View Name"
+   }
+  ],
+  "additional": [
+   {
+    "key": "BLUECATV2_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "BLUECATV2_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "BLUECATV2_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "BLUECATV2_SKIP_DEPLOY",
+    "description": "Skip quick deployements"
+   },
+   {
+    "key": "BLUECATV2_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "bookmyname",
+  "name": "BookMyName",
+  "url": "https://www.bookmyname.com/",
+  "credentials": [
+   {
+    "key": "BOOKMYNAME_PASSWORD",
+    "description": "Password"
+   },
+   {
+    "key": "BOOKMYNAME_USERNAME",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "BOOKMYNAME_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "BOOKMYNAME_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "BOOKMYNAME_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "BOOKMYNAME_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "brandit",
+  "name": "Brandit (deprecated)",
+  "url": "https://www.brandit.com/",
+  "credentials": [
+   {
+    "key": "BRANDIT_API_KEY",
+    "description": "The API key"
+   },
+   {
+    "key": "BRANDIT_API_USERNAME",
+    "description": "The API username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "BRANDIT_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "BRANDIT_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "BRANDIT_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 600)"
+   },
+   {
+    "key": "BRANDIT_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "bunny",
+  "name": "Bunny",
+  "url": "https://bunny.net",
+  "credentials": [
+   {
+    "key": "BUNNY_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "BUNNY_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "BUNNY_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "BUNNY_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "BUNNY_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "checkdomain",
+  "name": "Checkdomain",
+  "url": "https://checkdomain.de/",
+  "credentials": [
+   {
+    "key": "CHECKDOMAIN_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CHECKDOMAIN_ENDPOINT",
+    "description": "API endpoint URL, defaults to https://api.checkdomain.de"
+   },
+   {
+    "key": "CHECKDOMAIN_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "CHECKDOMAIN_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 300)"
+   },
+   {
+    "key": "CHECKDOMAIN_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 7)"
+   },
+   {
+    "key": "CHECKDOMAIN_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "civo",
+  "name": "Civo",
+  "url": "https://civo.com",
+  "credentials": [
+   {
+    "key": "CIVO_TOKEN",
+    "description": "Authentication token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CIVO_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 30)"
+   },
+   {
+    "key": "CIVO_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   },
+   {
+    "key": "CIVO_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "cloudru",
+  "name": "Cloud.ru",
+  "url": "https://cloud.ru",
+  "credentials": [
+   {
+    "key": "CLOUDRU_KEY_ID",
+    "description": "Key ID (login)"
+   },
+   {
+    "key": "CLOUDRU_SECRET",
+    "description": "Key Secret"
+   },
+   {
+    "key": "CLOUDRU_SERVICE_INSTANCE_ID",
+    "description": "Service Instance ID (parentId)"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CLOUDRU_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "CLOUDRU_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 5)"
+   },
+   {
+    "key": "CLOUDRU_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   },
+   {
+    "key": "CLOUDRU_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 120)"
+   },
+   {
+    "key": "CLOUDRU_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "clouddns",
+  "name": "CloudDNS",
+  "url": "https://vshosting.eu/",
+  "credentials": [
+   {
+    "key": "CLOUDDNS_CLIENT_ID",
+    "description": "Client ID"
+   },
+   {
+    "key": "CLOUDDNS_EMAIL",
+    "description": "Account email"
+   },
+   {
+    "key": "CLOUDDNS_PASSWORD",
+    "description": "Account password"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CLOUDDNS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "CLOUDDNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 5)"
+   },
+   {
+    "key": "CLOUDDNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "CLOUDDNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "cloudflare",
+  "name": "Cloudflare",
+  "url": "https://www.cloudflare.com/dns/",
+  "credentials": [
+   {
+    "key": "CF_API_EMAIL",
+    "description": "Account email"
+   },
+   {
+    "key": "CF_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "CF_DNS_API_TOKEN",
+    "description": "API token with DNS:Edit permission (since v3.1.0)"
+   },
+   {
+    "key": "CF_ZONE_API_TOKEN",
+    "description": "API token with Zone:Read permission (since v3.1.0)"
+   },
+   {
+    "key": "CLOUDFLARE_API_KEY",
+    "description": "Alias to CF_API_KEY"
+   },
+   {
+    "key": "CLOUDFLARE_DNS_API_TOKEN",
+    "description": "Alias to CF_DNS_API_TOKEN"
+   },
+   {
+    "key": "CLOUDFLARE_EMAIL",
+    "description": "Alias to CF_API_EMAIL"
+   },
+   {
+    "key": "CLOUDFLARE_ZONE_API_TOKEN",
+    "description": "Alias to CF_ZONE_API_TOKEN"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CLOUDFLARE_BASE_URL",
+    "description": "API base URL (Default: https://api.cloudflare.com/client/v4)"
+   },
+   {
+    "key": "CLOUDFLARE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: )"
+   },
+   {
+    "key": "CLOUDFLARE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "CLOUDFLARE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "CLOUDFLARE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "cloudns",
+  "name": "ClouDNS",
+  "url": "https://www.cloudns.net",
+  "credentials": [
+   {
+    "key": "CLOUDNS_AUTH_ID",
+    "description": "The API user ID"
+   },
+   {
+    "key": "CLOUDNS_AUTH_PASSWORD",
+    "description": "The password for API user ID"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CLOUDNS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "CLOUDNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "CLOUDNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 180)"
+   },
+   {
+    "key": "CLOUDNS_SUB_AUTH_ID",
+    "description": "The API sub user ID"
+   },
+   {
+    "key": "CLOUDNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "cloudxns",
+  "name": "CloudXNS (Deprecated)",
+  "url": "https://github.com/go-acme/lego/issues/2323",
+  "credentials": [
+   {
+    "key": "CLOUDXNS_API_KEY",
+    "description": "The API key"
+   },
+   {
+    "key": "CLOUDXNS_SECRET_KEY",
+    "description": "The API secret key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CLOUDXNS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: )"
+   },
+   {
+    "key": "CLOUDXNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: )"
+   },
+   {
+    "key": "CLOUDXNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: )"
+   },
+   {
+    "key": "CLOUDXNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: )"
+   }
+  ]
+ },
+ {
+  "code": "conoha",
+  "name": "ConoHa v2",
+  "url": "https://www.conoha.jp/",
+  "credentials": [
+   {
+    "key": "CONOHA_API_PASSWORD",
+    "description": "The API password"
+   },
+   {
+    "key": "CONOHA_API_USERNAME",
+    "description": "The API username"
+   },
+   {
+    "key": "CONOHA_TENANT_ID",
+    "description": "Tenant ID"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CONOHA_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "CONOHA_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "CONOHA_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "CONOHA_REGION",
+    "description": "The region (Default: tyo1)"
+   },
+   {
+    "key": "CONOHA_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "conohav3",
+  "name": "ConoHa v3",
+  "url": "https://www.conoha.jp/",
+  "credentials": [
+   {
+    "key": "CONOHAV3_API_PASSWORD",
+    "description": "The API password"
+   },
+   {
+    "key": "CONOHAV3_API_USER_ID",
+    "description": "The API user ID"
+   },
+   {
+    "key": "CONOHAV3_TENANT_ID",
+    "description": "Tenant ID"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CONOHAV3_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "CONOHAV3_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "CONOHAV3_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "CONOHAV3_REGION",
+    "description": "The region (Default: c3j1)"
+   },
+   {
+    "key": "CONOHAV3_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "constellix",
+  "name": "Constellix",
+  "url": "https://constellix.com",
+  "credentials": [
+   {
+    "key": "CONSTELLIX_API_KEY",
+    "description": "User API key"
+   },
+   {
+    "key": "CONSTELLIX_SECRET_KEY",
+    "description": "User secret key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CONSTELLIX_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "CONSTELLIX_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "CONSTELLIX_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "CONSTELLIX_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "corenetworks",
+  "name": "Core-Networks",
+  "url": "https://www.core-networks.de/",
+  "credentials": [
+   {
+    "key": "CORENETWORKS_LOGIN",
+    "description": "The username of the API account"
+   },
+   {
+    "key": "CORENETWORKS_PASSWORD",
+    "description": "The password"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CORENETWORKS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "CORENETWORKS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "CORENETWORKS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "CORENETWORKS_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   },
+   {
+    "key": "CORENETWORKS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600)"
+   }
+  ]
+ },
+ {
+  "code": "cpanel",
+  "name": "CPanel/WHM",
+  "url": "https://cpanel.net/",
+  "credentials": [
+   {
+    "key": "CPANEL_BASE_URL",
+    "description": "API server URL"
+   },
+   {
+    "key": "CPANEL_TOKEN",
+    "description": "API token"
+   },
+   {
+    "key": "CPANEL_USERNAME",
+    "description": "username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CPANEL_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "CPANEL_MODE",
+    "description": "use cpanel API or WHM API (Default: cpanel)"
+   },
+   {
+    "key": "CPANEL_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "CPANEL_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "CPANEL_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "czechia",
+  "name": "Czechia",
+  "url": "https://www.czechia.com/",
+  "credentials": [
+   {
+    "key": "CZECHIA_TOKEN",
+    "description": "Authorization token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "CZECHIA_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "CZECHIA_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "CZECHIA_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "CZECHIA_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "ddnss",
+  "name": "DDnss (DynDNS Service)",
+  "url": "https://ddnss.de/",
+  "credentials": [
+   {
+    "key": "DDNSS_KEY",
+    "description": "Update key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DDNSS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DDNSS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "DDNSS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "DDNSS_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   },
+   {
+    "key": "DDNSS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "derak",
+  "name": "Derak Cloud",
+  "url": "https://derak.cloud/",
+  "credentials": [
+   {
+    "key": "DERAK_API_KEY",
+    "description": "The API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DERAK_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DERAK_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 5)"
+   },
+   {
+    "key": "DERAK_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "DERAK_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   },
+   {
+    "key": "DERAK_WEBSITE_ID",
+    "description": "Force the zone/website ID"
+   }
+  ]
+ },
+ {
+  "code": "desec",
+  "name": "deSEC.io",
+  "url": "https://desec.io",
+  "credentials": [
+   {
+    "key": "DESEC_TOKEN",
+    "description": "Domain token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DESEC_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DESEC_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 4)"
+   },
+   {
+    "key": "DESEC_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "DESEC_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600)"
+   }
+  ]
+ },
+ {
+  "code": "designate",
+  "name": "Designate DNSaaS for Openstack",
+  "url": "https://docs.openstack.org/designate/latest/",
+  "credentials": [
+   {
+    "key": "OS_APPLICATION_CREDENTIAL_ID",
+    "description": "Application credential ID"
+   },
+   {
+    "key": "OS_APPLICATION_CREDENTIAL_NAME",
+    "description": "Application credential name"
+   },
+   {
+    "key": "OS_APPLICATION_CREDENTIAL_SECRET",
+    "description": "Application credential secret"
+   },
+   {
+    "key": "OS_AUTH_URL",
+    "description": "Identity endpoint URL"
+   },
+   {
+    "key": "OS_PASSWORD",
+    "description": "Password"
+   },
+   {
+    "key": "OS_PROJECT_NAME",
+    "description": "Project name"
+   },
+   {
+    "key": "OS_REGION_NAME",
+    "description": "Region name"
+   },
+   {
+    "key": "OS_USERNAME",
+    "description": "Username"
+   },
+   {
+    "key": "OS_USER_ID",
+    "description": "User ID"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DESIGNATE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "DESIGNATE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 600)"
+   },
+   {
+    "key": "DESIGNATE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 10)"
+   },
+   {
+    "key": "DESIGNATE_ZONE_NAME",
+    "description": "The zone name to use in the OpenStack Project to manage TXT records."
+   },
+   {
+    "key": "OS_PROJECT_ID",
+    "description": "Project ID"
+   },
+   {
+    "key": "OS_TENANT_NAME",
+    "description": "Tenant name (deprecated see OS_PROJECT_NAME and OS_PROJECT_ID)"
+   }
+  ]
+ },
+ {
+  "code": "digitalocean",
+  "name": "Digital Ocean",
+  "url": "https://www.digitalocean.com/docs/networking/dns/",
+  "credentials": [
+   {
+    "key": "DO_AUTH_TOKEN",
+    "description": "Authentication token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DO_API_URL",
+    "description": "The URL of the API"
+   },
+   {
+    "key": "DO_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DO_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 5)"
+   },
+   {
+    "key": "DO_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "DO_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 30)"
+   }
+  ]
+ },
+ {
+  "code": "directadmin",
+  "name": "DirectAdmin",
+  "url": "https://www.directadmin.com",
+  "credentials": [
+   {
+    "key": "DIRECTADMIN_API_URL",
+    "description": "URL of the API"
+   },
+   {
+    "key": "DIRECTADMIN_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "DIRECTADMIN_USERNAME",
+    "description": "API username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DIRECTADMIN_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DIRECTADMIN_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 5)"
+   },
+   {
+    "key": "DIRECTADMIN_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "DIRECTADMIN_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 30)"
+   },
+   {
+    "key": "DIRECTADMIN_ZONE_NAME",
+    "description": "Zone name used to add the TXT record"
+   }
+  ]
+ },
+ {
+  "code": "dnsmadeeasy",
+  "name": "DNS Made Easy",
+  "url": "https://dnsmadeeasy.com/",
+  "credentials": [
+   {
+    "key": "DNSMADEEASY_API_KEY",
+    "description": "The API key"
+   },
+   {
+    "key": "DNSMADEEASY_API_SECRET",
+    "description": "The API Secret key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DNSMADEEASY_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "DNSMADEEASY_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "DNSMADEEASY_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "DNSMADEEASY_SANDBOX",
+    "description": "Activate the sandbox (boolean)"
+   },
+   {
+    "key": "DNSMADEEASY_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "rfc2136",
+  "name": "DNS Update (RFC2136)",
+  "url": "https://www.rfc-editor.org/rfc/rfc2136.html",
+  "credentials": [
+   {
+    "key": "DNSUPDATE_NAMESERVER",
+    "description": "Network address in the form \"host\" or \"host:port\""
+   }
+  ],
+  "additional": [
+   {
+    "key": "DNSUPDATE_DNS_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "DNSUPDATE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "DNSUPDATE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "DNSUPDATE_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   },
+   {
+    "key": "DNSUPDATE_TSIG_ALGORITHM",
+    "description": "TSIG algorithm. See [miekg/dns#tsig.go](https://github.com/miekg/dns/blob/master/tsig.go) for supported values. To disable TSIG authentication, leave the `DNSUPDATE_TSIG_KEY` or `DNSUPDATE_TSIG_SECRET` variables unset."
+   },
+   {
+    "key": "DNSUPDATE_TSIG_FILE",
+    "description": "Path to a key file generated by tsig-keygen"
+   },
+   {
+    "key": "DNSUPDATE_TSIG_GSS_KEYTAB_FILE",
+    "description": "Path to Kerberos keytab file. The TSIG algorithm must be `gss-tsig.`."
+   },
+   {
+    "key": "DNSUPDATE_TSIG_GSS_PASSWORD",
+    "description": "Kerberos password. The TSIG algorithm must be `gss-tsig.`."
+   },
+   {
+    "key": "DNSUPDATE_TSIG_GSS_REALM",
+    "description": "Kerberos realm. The TSIG algorithm must be `gss-tsig.`."
+   },
+   {
+    "key": "DNSUPDATE_TSIG_GSS_USERNAME",
+    "description": "Kerberos username. The TSIG algorithm must be `gss-tsig.`."
+   },
+   {
+    "key": "DNSUPDATE_TSIG_KEY",
+    "description": "Name of the secret key as defined in DNS server configuration. To disable TSIG authentication, leave the `DNSUPDATE_TSIG_KEY` variable unset."
+   },
+   {
+    "key": "DNSUPDATE_TSIG_SECRET",
+    "description": "Secret key payload. To disable TSIG authentication, leave the `DNSUPDATE_TSIG_SECRET` variable unset."
+   },
+   {
+    "key": "DNSUPDATE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   },
+   {
+    "key": "DNSUPDATE_ZONES",
+    "description": "List of potential zones (separated by commas)"
+   }
+  ]
+ },
+ {
+  "code": "dnsexit",
+  "name": "DNSExit",
+  "url": "https://dnsexit.com",
+  "credentials": [
+   {
+    "key": "DNSEXIT_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DNSEXIT_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DNSEXIT_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "DNSEXIT_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   },
+   {
+    "key": "DNSEXIT_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "dnshomede",
+  "name": "dnsHome.de",
+  "url": "https://www.dnshome.de",
+  "credentials": [
+   {
+    "key": "DNSHOMEDE_CREDENTIALS",
+    "description": "Comma-separated list of domain:password credential pairs"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DNSHOMEDE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DNSHOMEDE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 1200)"
+   },
+   {
+    "key": "DNSHOMEDE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 2)"
+   },
+   {
+    "key": "DNSHOMEDE_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "dnsimple",
+  "name": "DNSimple",
+  "url": "https://dnsimple.com/",
+  "credentials": [
+   {
+    "key": "DNSIMPLE_OAUTH_TOKEN",
+    "description": "OAuth token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DNSIMPLE_BASE_URL",
+    "description": "API endpoint URL"
+   },
+   {
+    "key": "DNSIMPLE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "DNSIMPLE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "DNSIMPLE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "dnspod",
+  "name": "DNSPod (deprecated)",
+  "url": "https://www.dnspod.com/",
+  "credentials": [
+   {
+    "key": "DNSPOD_API_KEY",
+    "description": "The user token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DNSPOD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DNSPOD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "DNSPOD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "DNSPOD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "dode",
+  "name": "Domain Offensive (do.de)",
+  "url": "https://www.do.de/",
+  "credentials": [
+   {
+    "key": "DODE_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DODE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DODE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "DODE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "DODE_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "domeneshop",
+  "name": "Domeneshop",
+  "url": "https://domene.shop",
+  "credentials": [
+   {
+    "key": "DOMENESHOP_API_SECRET",
+    "description": "API secret"
+   },
+   {
+    "key": "DOMENESHOP_API_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DOMENESHOP_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DOMENESHOP_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 20)"
+   },
+   {
+    "key": "DOMENESHOP_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "dreamhost",
+  "name": "DreamHost",
+  "url": "https://www.dreamhost.com",
+  "credentials": [
+   {
+    "key": "DREAMHOST_API_KEY",
+    "description": "The API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DREAMHOST_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DREAMHOST_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 60)"
+   },
+   {
+    "key": "DREAMHOST_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 3600)"
+   }
+  ]
+ },
+ {
+  "code": "duckdns",
+  "name": "Duck DNS",
+  "url": "https://www.duckdns.org/",
+  "credentials": [
+   {
+    "key": "DUCKDNS_TOKEN",
+    "description": "Account token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DUCKDNS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DUCKDNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "DUCKDNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "DUCKDNS_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "dyn",
+  "name": "Dyn",
+  "url": "https://dyn.com/",
+  "credentials": [
+   {
+    "key": "DYN_CUSTOMER_NAME",
+    "description": "Customer name"
+   },
+   {
+    "key": "DYN_PASSWORD",
+    "description": "Password"
+   },
+   {
+    "key": "DYN_USER_NAME",
+    "description": "User name"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DYN_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "DYN_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "DYN_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "DYN_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "dyndnsfree",
+  "name": "DynDnsFree.de",
+  "url": "https://www.dyndnsfree.de",
+  "credentials": [
+   {
+    "key": "DYNDNSFREE_PASSWORD",
+    "description": "Password"
+   },
+   {
+    "key": "DYNDNSFREE_USERNAME",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DYNDNSFREE_HTTP_TIMEOUT",
+    "description": "Request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DYNDNSFREE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "DYNDNSFREE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "dynu",
+  "name": "Dynu",
+  "url": "https://www.dynu.com/",
+  "credentials": [
+   {
+    "key": "DYNU_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "DYNU_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "DYNU_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "DYNU_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 180)"
+   },
+   {
+    "key": "DYNU_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "easydns",
+  "name": "EasyDNS",
+  "url": "https://easydns.com/",
+  "credentials": [
+   {
+    "key": "EASYDNS_KEY",
+    "description": "API Key"
+   },
+   {
+    "key": "EASYDNS_TOKEN",
+    "description": "API Token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "EASYDNS_ENDPOINT",
+    "description": "The endpoint URL of the API Server"
+   },
+   {
+    "key": "EASYDNS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "EASYDNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "EASYDNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "EASYDNS_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   },
+   {
+    "key": "EASYDNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "edgecenter",
+  "name": "EdgeCenter",
+  "url": "https://edgecenter.ru/dns",
+  "credentials": [
+   {
+    "key": "EDGECENTER_PERMANENT_API_TOKEN",
+    "description": "Permanent API token (https://edgecenter.ru/blog/permanent-api-token-explained/)"
+   }
+  ],
+  "additional": [
+   {
+    "key": "EDGECENTER_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "EDGECENTER_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 20)"
+   },
+   {
+    "key": "EDGECENTER_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 360)"
+   },
+   {
+    "key": "EDGECENTER_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "efficientip",
+  "name": "Efficient IP",
+  "url": "https://efficientip.com/",
+  "credentials": [
+   {
+    "key": "EFFICIENTIP_DNS_NAME",
+    "description": "DNS name (ex: dns.smart)"
+   },
+   {
+    "key": "EFFICIENTIP_HOSTNAME",
+    "description": "Hostname (ex: foo.example.com)"
+   },
+   {
+    "key": "EFFICIENTIP_PASSWORD",
+    "description": "Password"
+   },
+   {
+    "key": "EFFICIENTIP_USERNAME",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "EFFICIENTIP_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "EFFICIENTIP_INSECURE_SKIP_VERIFY",
+    "description": "Whether or not to verify EfficientIP API certificate"
+   },
+   {
+    "key": "EFFICIENTIP_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "EFFICIENTIP_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "EFFICIENTIP_VIEW_NAME",
+    "description": "View name (ex: external)"
+   }
+  ]
+ },
+ {
+  "code": "epik",
+  "name": "Epik",
+  "url": "https://www.epik.com/",
+  "credentials": [
+   {
+    "key": "EPIK_SIGNATURE",
+    "description": "Epik API signature (https://registrar.epik.com/account/api-settings/)"
+   }
+  ],
+  "additional": [
+   {
+    "key": "EPIK_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "EPIK_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "EPIK_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "EPIK_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600)"
+   }
+  ]
+ },
+ {
+  "code": "eurodns",
+  "name": "EuroDNS",
+  "url": "https://www.eurodns.com/",
+  "credentials": [
+   {
+    "key": "EURODNS_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "EURODNS_APP_ID",
+    "description": "Application ID"
+   }
+  ],
+  "additional": [
+   {
+    "key": "EURODNS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "EURODNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "EURODNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "EURODNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "excedo",
+  "name": "Excedo",
+  "url": "https://excedo.se/",
+  "credentials": [
+   {
+    "key": "EXCEDO_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "EXCEDO_API_URL",
+    "description": "API base URL"
+   }
+  ],
+  "additional": [
+   {
+    "key": "EXCEDO_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "EXCEDO_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "EXCEDO_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   },
+   {
+    "key": "EXCEDO_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "exoscale",
+  "name": "Exoscale",
+  "url": "https://www.exoscale.com/",
+  "credentials": [
+   {
+    "key": "EXOSCALE_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "EXOSCALE_API_SECRET",
+    "description": "API secret"
+   }
+  ],
+  "additional": [
+   {
+    "key": "EXOSCALE_ENDPOINT",
+    "description": "API endpoint URL"
+   },
+   {
+    "key": "EXOSCALE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 60)"
+   },
+   {
+    "key": "EXOSCALE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "EXOSCALE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "EXOSCALE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "f5xc",
+  "name": "F5 XC",
+  "url": "https://www.f5.com/products/distributed-cloud-services",
+  "credentials": [
+   {
+    "key": "F5XC_API_TOKEN",
+    "description": "API token"
+   },
+   {
+    "key": "F5XC_GROUP_NAME",
+    "description": "Group name"
+   },
+   {
+    "key": "F5XC_TENANT_NAME",
+    "description": "XC Tenant shortname"
+   }
+  ],
+  "additional": [
+   {
+    "key": "F5XC_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "F5XC_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "F5XC_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "F5XC_SERVER",
+    "description": "Server domain (Default: console.ves.volterra.io)"
+   },
+   {
+    "key": "F5XC_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "freemyip",
+  "name": "freemyip.com",
+  "url": "https://freemyip.com/",
+  "credentials": [
+   {
+    "key": "FREEMYIP_TOKEN",
+    "description": "Account token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "FREEMYIP_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "FREEMYIP_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "FREEMYIP_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "FREEMYIP_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   },
+   {
+    "key": "FREEMYIP_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600)"
+   }
+  ]
+ },
+ {
+  "code": "namesurfer",
+  "name": "FusionLayer NameSurfer",
+  "url": "https://www.fusionlayer.com/",
+  "credentials": [
+   {
+    "key": "NAMESURFER_API_KEY",
+    "description": "API key name"
+   },
+   {
+    "key": "NAMESURFER_API_SECRET",
+    "description": "API secret"
+   },
+   {
+    "key": "NAMESURFER_BASE_URL",
+    "description": "The base URL of NameSurfer API (jsonrpc10) endpoint URL (e.g., https://foo.example.com:8443/API/NSService_10)"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NAMESURFER_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "NAMESURFER_INSECURE_SKIP_VERIFY",
+    "description": "Whether to verify the API certificate"
+   },
+   {
+    "key": "NAMESURFER_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "NAMESURFER_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "NAMESURFER_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   },
+   {
+    "key": "NAMESURFER_VIEW",
+    "description": "DNS view name (optional, default: empty string)"
+   }
+  ]
+ },
+ {
+  "code": "gcore",
+  "name": "G-Core",
+  "url": "https://gcore.com/dns/",
+  "credentials": [
+   {
+    "key": "GCORE_PERMANENT_API_TOKEN",
+    "description": "Permanent API token (https://gcore.com/blog/permanent-api-token-explained/)"
+   }
+  ],
+  "additional": [
+   {
+    "key": "GCORE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "GCORE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 20)"
+   },
+   {
+    "key": "GCORE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 360)"
+   },
+   {
+    "key": "GCORE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "gandi",
+  "name": "Gandi",
+  "url": "https://www.gandi.net",
+  "credentials": [
+   {
+    "key": "GANDI_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "GANDI_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 60)"
+   },
+   {
+    "key": "GANDI_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 60)"
+   },
+   {
+    "key": "GANDI_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 2400)"
+   },
+   {
+    "key": "GANDI_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "gandiv5",
+  "name": "Gandi Live DNS (v5)",
+  "url": "https://www.gandi.net",
+  "credentials": [
+   {
+    "key": "GANDIV5_API_KEY",
+    "description": "API key (Deprecated)"
+   },
+   {
+    "key": "GANDIV5_PERSONAL_ACCESS_TOKEN",
+    "description": "Personal Access Token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "GANDIV5_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "GANDIV5_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 20)"
+   },
+   {
+    "key": "GANDIV5_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 1200)"
+   },
+   {
+    "key": "GANDIV5_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "gigahostno",
+  "name": "Gigahost.no",
+  "url": "https://gigahost.no/",
+  "credentials": [
+   {
+    "key": "GIGAHOSTNO_PASSWORD",
+    "description": "Password"
+   },
+   {
+    "key": "GIGAHOSTNO_USERNAME",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "GIGAHOSTNO_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "GIGAHOSTNO_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "GIGAHOSTNO_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "GIGAHOSTNO_SECRET",
+    "description": "TOTP secret"
+   },
+   {
+    "key": "GIGAHOSTNO_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "glesys",
+  "name": "Glesys",
+  "url": "https://glesys.com/",
+  "credentials": [
+   {
+    "key": "GLESYS_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "GLESYS_API_USER",
+    "description": "API user"
+   }
+  ],
+  "additional": [
+   {
+    "key": "GLESYS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "GLESYS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 20)"
+   },
+   {
+    "key": "GLESYS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 1200)"
+   },
+   {
+    "key": "GLESYS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "godaddy",
+  "name": "Go Daddy",
+  "url": "https://godaddy.com",
+  "credentials": [
+   {
+    "key": "GODADDY_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "GODADDY_API_SECRET",
+    "description": "API secret"
+   }
+  ],
+  "additional": [
+   {
+    "key": "GODADDY_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "GODADDY_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "GODADDY_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "GODADDY_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "gcloud",
+  "name": "Google Cloud",
+  "url": "https://cloud.google.com",
+  "credentials": [
+   {
+    "key": "Application Default Credentials",
+    "description": "[Documentation](https://cloud.google.com/docs/authentication/production#providing_credentials_to_your_application)"
+   },
+   {
+    "key": "GCE_PROJECT",
+    "description": "Project name (by default, the project name is auto-detected by using the metadata service)"
+   },
+   {
+    "key": "GCE_SERVICE_ACCOUNT",
+    "description": "Account"
+   },
+   {
+    "key": "GCE_SERVICE_ACCOUNT_FILE",
+    "description": "Account file path"
+   }
+  ],
+  "additional": [
+   {
+    "key": "GCE_ALLOW_PRIVATE_ZONE",
+    "description": "Allows requested domain to be in private DNS zone, works only with a private ACME server (by default: false)"
+   },
+   {
+    "key": "GCE_IMPERSONATE_SERVICE_ACCOUNT",
+    "description": "Service account email to impersonate"
+   },
+   {
+    "key": "GCE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 5)"
+   },
+   {
+    "key": "GCE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 180)"
+   },
+   {
+    "key": "GCE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   },
+   {
+    "key": "GCE_ZONE_ID",
+    "description": "Allows to skip the automatic detection of the zone"
+   }
+  ]
+ },
+ {
+  "code": "googledomains",
+  "name": "Google Domains",
+  "url": "https://github.com/go-acme/lego/issues/2553",
+  "credentials": [
+   {
+    "key": "GOOGLE_DOMAINS_ACCESS_TOKEN",
+    "description": "Access token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "GOOGLE_DOMAINS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "GOOGLE_DOMAINS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "GOOGLE_DOMAINS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "gravity",
+  "name": "Gravity",
+  "url": "https://gravity.beryju.io/",
+  "credentials": [
+   {
+    "key": "GRAVITY_PASSWORD",
+    "description": "Password"
+   },
+   {
+    "key": "GRAVITY_SERVER_URL",
+    "description": "URL of the server"
+   },
+   {
+    "key": "GRAVITY_USERNAME",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "GRAVITY_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "GRAVITY_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "GRAVITY_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "GRAVITY_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 1)"
+   }
+  ]
+ },
+ {
+  "code": "hetzner",
+  "name": "Hetzner",
+  "url": "https://hetzner.com",
+  "credentials": [
+   {
+    "key": "HETZNER_API_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "HETZNER_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "HETZNER_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "HETZNER_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "HETZNER_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "hostingde",
+  "name": "Hosting.de",
+  "url": "https://www.hosting.de/",
+  "credentials": [
+   {
+    "key": "HOSTINGDE_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "HOSTINGDE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "HOSTINGDE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "HOSTINGDE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "HOSTINGDE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   },
+   {
+    "key": "HOSTINGDE_ZONE_NAME",
+    "description": "Zone name in ACE format"
+   }
+  ]
+ },
+ {
+  "code": "hostingnl",
+  "name": "Hosting.nl",
+  "url": "https://hosting.nl",
+  "credentials": [
+   {
+    "key": "HOSTINGNL_API_KEY",
+    "description": "The API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "HOSTINGNL_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "HOSTINGNL_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "HOSTINGNL_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "HOSTINGNL_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "hostinger",
+  "name": "Hostinger",
+  "url": "https://www.hostinger.com/",
+  "credentials": [
+   {
+    "key": "HOSTINGER_API_TOKEN",
+    "description": "API Token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "HOSTINGER_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "HOSTINGER_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "HOSTINGER_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "HOSTINGER_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "hosttech",
+  "name": "Hosttech",
+  "url": "https://www.hosttech.eu/",
+  "credentials": [
+   {
+    "key": "HOSTTECH_API_KEY",
+    "description": "API login"
+   },
+   {
+    "key": "HOSTTECH_PASSWORD",
+    "description": "API password"
+   }
+  ],
+  "additional": [
+   {
+    "key": "HOSTTECH_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "HOSTTECH_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "HOSTTECH_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "HOSTTECH_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600)"
+   }
+  ]
+ },
+ {
+  "code": "httpreq",
+  "name": "HTTP request",
+  "url": "/lego/dns/httpreq/",
+  "credentials": [
+   {
+    "key": "HTTPREQ_ENDPOINT",
+    "description": "The URL of the server"
+   },
+   {
+    "key": "HTTPREQ_MODE",
+    "description": "`RAW`, none"
+   }
+  ],
+  "additional": [
+   {
+    "key": "HTTPREQ_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "HTTPREQ_PASSWORD",
+    "description": "Basic authentication password"
+   },
+   {
+    "key": "HTTPREQ_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "HTTPREQ_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "HTTPREQ_USERNAME",
+    "description": "Basic authentication username"
+   }
+  ]
+ },
+ {
+  "code": "httpnet",
+  "name": "http.net",
+  "url": "https://www.http.net/",
+  "credentials": [
+   {
+    "key": "HTTPNET_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "HTTPNET_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "HTTPNET_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "HTTPNET_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "HTTPNET_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   },
+   {
+    "key": "HTTPNET_ZONE_NAME",
+    "description": "Zone name in ACE format"
+   }
+  ]
+ },
+ {
+  "code": "huaweicloud",
+  "name": "Huawei Cloud",
+  "url": "https://huaweicloud.com",
+  "credentials": [
+   {
+    "key": "HUAWEICLOUD_ACCESS_KEY_ID",
+    "description": "Access key ID"
+   },
+   {
+    "key": "HUAWEICLOUD_REGION",
+    "description": "Region"
+   },
+   {
+    "key": "HUAWEICLOUD_SECRET_ACCESS_KEY",
+    "description": "Access Key secret"
+   }
+  ],
+  "additional": [
+   {
+    "key": "HUAWEICLOUD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "HUAWEICLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "HUAWEICLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "HUAWEICLOUD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "hurricane",
+  "name": "Hurricane Electric DNS",
+  "url": "https://dns.he.net/",
+  "credentials": [
+   {
+    "key": "HURRICANE_TOKENS",
+    "description": "TXT record names and tokens"
+   }
+  ],
+  "additional": [
+   {
+    "key": "HURRICANE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "HURRICANE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "HURRICANE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation (Default: 300)"
+   },
+   {
+    "key": "HURRICANE_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "hyperone",
+  "name": "HyperOne",
+  "url": "https://www.hyperone.com",
+  "credentials": [],
+  "additional": [
+   {
+    "key": "HYPERONE_API_URL",
+    "description": "Allows to pass custom API Endpoint to be used in the challenge (default https://api.hyperone.com/v2)"
+   },
+   {
+    "key": "HYPERONE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "HYPERONE_LOCATION_ID",
+    "description": "Specifies location (region) to be used in API calls. (default pl-waw-1)"
+   },
+   {
+    "key": "HYPERONE_PASSPORT_LOCATION",
+    "description": "Allows to pass custom passport file location (default ~/.h1/passport.json)"
+   },
+   {
+    "key": "HYPERONE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 60)"
+   },
+   {
+    "key": "HYPERONE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 2)"
+   },
+   {
+    "key": "HYPERONE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "ibmcloud",
+  "name": "IBM Cloud (SoftLayer)",
+  "url": "https://www.ibm.com/cloud/",
+  "credentials": [
+   {
+    "key": "SOFTLAYER_API_KEY",
+    "description": "Classic Infrastructure API key"
+   },
+   {
+    "key": "SOFTLAYER_USERNAME",
+    "description": "Username (IBM Cloud is {accountID}_{emailAddress})"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SOFTLAYER_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "SOFTLAYER_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "SOFTLAYER_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "SOFTLAYER_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "iijdpf",
+  "name": "IIJ DNS Platform Service",
+  "url": "https://www.iij.ad.jp/en/biz/dns-pfm/",
+  "credentials": [
+   {
+    "key": "IIJ_DPF_API_TOKEN",
+    "description": "API token"
+   },
+   {
+    "key": "IIJ_DPF_DPM_SERVICE_CODE",
+    "description": "IIJ Managed DNS Service's service code"
+   }
+  ],
+  "additional": [
+   {
+    "key": "IIJ_DPF_API_ENDPOINT",
+    "description": "API endpoint URL, defaults to https://api.dns-platform.jp/dpf/v1"
+   },
+   {
+    "key": "IIJ_DPF_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 5)"
+   },
+   {
+    "key": "IIJ_DPF_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 660)"
+   },
+   {
+    "key": "IIJ_DPF_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "infoblox",
+  "name": "Infoblox",
+  "url": "https://www.infoblox.com/",
+  "credentials": [
+   {
+    "key": "INFOBLOX_HOST",
+    "description": "Host URI"
+   },
+   {
+    "key": "INFOBLOX_PASSWORD",
+    "description": "Account Password"
+   },
+   {
+    "key": "INFOBLOX_USERNAME",
+    "description": "Account Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "INFOBLOX_CA_CERTIFICATE",
+    "description": "The path to the CA certificate (PEM encoded)"
+   },
+   {
+    "key": "INFOBLOX_DNS_VIEW",
+    "description": "The view for the TXT records (Default: External)"
+   },
+   {
+    "key": "INFOBLOX_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "INFOBLOX_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "INFOBLOX_PORT",
+    "description": "The port for the infoblox grid manager  (Default: 443)"
+   },
+   {
+    "key": "INFOBLOX_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "INFOBLOX_SSL_VERIFY",
+    "description": "Whether or not to verify the TLS certificate  (Default: true)"
+   },
+   {
+    "key": "INFOBLOX_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   },
+   {
+    "key": "INFOBLOX_WAPI_VERSION",
+    "description": "The version of WAPI being used  (Default: 2.11)"
+   }
+  ]
+ },
+ {
+  "code": "infomaniak",
+  "name": "Infomaniak",
+  "url": "https://www.infomaniak.com/",
+  "credentials": [
+   {
+    "key": "INFOMANIAK_ACCESS_TOKEN",
+    "description": "Access token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "INFOMANIAK_ENDPOINT",
+    "description": "https://api.infomaniak.com"
+   },
+   {
+    "key": "INFOMANIAK_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "INFOMANIAK_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "INFOMANIAK_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "INFOMANIAK_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "iij",
+  "name": "Internet Initiative Japan",
+  "url": "https://www.iij.ad.jp/en/",
+  "credentials": [
+   {
+    "key": "IIJ_API_ACCESS_KEY",
+    "description": "API access key"
+   },
+   {
+    "key": "IIJ_API_SECRET_KEY",
+    "description": "API secret key"
+   },
+   {
+    "key": "IIJ_DO_SERVICE_CODE",
+    "description": "DO service code"
+   }
+  ],
+  "additional": [
+   {
+    "key": "IIJ_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 4)"
+   },
+   {
+    "key": "IIJ_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 240)"
+   },
+   {
+    "key": "IIJ_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "internetbs",
+  "name": "Internet.bs",
+  "url": "https://internetbs.net",
+  "credentials": [
+   {
+    "key": "INTERNET_BS_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "INTERNET_BS_PASSWORD",
+    "description": "API password"
+   }
+  ],
+  "additional": [
+   {
+    "key": "INTERNET_BS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "INTERNET_BS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "INTERNET_BS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "INTERNET_BS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600)"
+   }
+  ]
+ },
+ {
+  "code": "inwx",
+  "name": "INWX",
+  "url": "https://www.inwx.de/en",
+  "credentials": [
+   {
+    "key": "INWX_PASSWORD",
+    "description": "Password"
+   },
+   {
+    "key": "INWX_USERNAME",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "INWX_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "INWX_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 360)"
+   },
+   {
+    "key": "INWX_SANDBOX",
+    "description": "Activate the sandbox (boolean)"
+   },
+   {
+    "key": "INWX_SHARED_SECRET",
+    "description": "shared secret related to 2FA"
+   },
+   {
+    "key": "INWX_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "ionos",
+  "name": "Ionos",
+  "url": "https://ionos.com",
+  "credentials": [
+   {
+    "key": "IONOS_API_KEY",
+    "description": "API key `\u003cprefix\u003e.\u003csecret\u003e` https://developer.hosting.ionos.com/docs/getstarted"
+   }
+  ],
+  "additional": [
+   {
+    "key": "IONOS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "IONOS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "IONOS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 900)"
+   },
+   {
+    "key": "IONOS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "ionoscloud",
+  "name": "Ionos Cloud",
+  "url": "https://cloud.ionos.de/network/cloud-dns",
+  "credentials": [
+   {
+    "key": "IONOSCLOUD_API_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "IONOSCLOUD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "IONOSCLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "IONOSCLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "IONOSCLOUD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "ipv64",
+  "name": "IPv64",
+  "url": "https://ipv64.net/",
+  "credentials": [
+   {
+    "key": "IPV64_API_KEY",
+    "description": "Account API Key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "IPV64_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "IPV64_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "IPV64_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "ispconfig",
+  "name": "ISPConfig 3",
+  "url": "https://www.ispconfig.org/",
+  "credentials": [
+   {
+    "key": "ISPCONFIG_PASSWORD",
+    "description": "Password"
+   },
+   {
+    "key": "ISPCONFIG_SERVER_URL",
+    "description": "Server URL"
+   },
+   {
+    "key": "ISPCONFIG_USERNAME",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ISPCONFIG_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ISPCONFIG_INSECURE_SKIP_VERIFY",
+    "description": "Whether to verify the API certificate"
+   },
+   {
+    "key": "ISPCONFIG_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ISPCONFIG_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "ISPCONFIG_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "ispconfigddns",
+  "name": "ISPConfig 3 - Dynamic DNS (DDNS) Module",
+  "url": "https://www.ispconfig.org/",
+  "credentials": [
+   {
+    "key": "ISPCONFIG_DDNS_SERVER_URL",
+    "description": "API server URL (ex: https://panel.example.com:8080)"
+   },
+   {
+    "key": "ISPCONFIG_DDNS_TOKEN",
+    "description": "DDNS API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ISPCONFIG_DDNS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ISPCONFIG_DDNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ISPCONFIG_DDNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "ISPCONFIG_DDNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600)"
+   }
+  ]
+ },
+ {
+  "code": "iwantmyname",
+  "name": "iwantmyname (Deprecated)",
+  "url": "https://iwantmyname.com",
+  "credentials": [
+   {
+    "key": "IWANTMYNAME_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "IWANTMYNAME_USERNAME",
+    "description": "API username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "IWANTMYNAME_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "IWANTMYNAME_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "IWANTMYNAME_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "IWANTMYNAME_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "jdcloud",
+  "name": "JD Cloud",
+  "url": "https://www.jdcloud.com/",
+  "credentials": [
+   {
+    "key": "JDCLOUD_ACCESS_KEY_ID",
+    "description": "Access key ID"
+   },
+   {
+    "key": "JDCLOUD_ACCESS_KEY_SECRET",
+    "description": "Access key secret"
+   }
+  ],
+  "additional": [
+   {
+    "key": "JDCLOUD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "JDCLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "JDCLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "JDCLOUD_REGION_ID",
+    "description": "Region ID (Default: cn-north-1)"
+   },
+   {
+    "key": "JDCLOUD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "joker",
+  "name": "Joker",
+  "url": "https://joker.com",
+  "credentials": [
+   {
+    "key": "JOKER_API_KEY",
+    "description": "API key (only with DMAPI mode)"
+   },
+   {
+    "key": "JOKER_API_MODE",
+    "description": "'DMAPI' or 'SVC'. DMAPI is for resellers accounts. (Default: DMAPI)"
+   },
+   {
+    "key": "JOKER_PASSWORD",
+    "description": "Joker.com password"
+   },
+   {
+    "key": "JOKER_USERNAME",
+    "description": "Joker.com username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "JOKER_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 60)"
+   },
+   {
+    "key": "JOKER_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "JOKER_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "JOKER_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60), only with 'SVC' mode"
+   },
+   {
+    "key": "JOKER_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "acme-dns",
+  "name": "Joohoi's ACME-DNS",
+  "url": "https://github.com/joohoi/acme-dns",
+  "credentials": [
+   {
+    "key": "ACME_DNS_API_BASE",
+    "description": "The ACME-DNS API address"
+   },
+   {
+    "key": "ACME_DNS_STORAGE_BASE_URL",
+    "description": "The ACME-DNS JSON account data server."
+   },
+   {
+    "key": "ACME_DNS_STORAGE_PATH",
+    "description": "The ACME-DNS JSON account data file. A per-domain account will be registered/persisted to this file and used for TXT updates."
+   }
+  ],
+  "additional": [
+   {
+    "key": "ACME_DNS_ALLOWLIST",
+    "description": "Source networks using CIDR notation (multiple values should be separated with a comma)."
+   }
+  ]
+ },
+ {
+  "code": "keyhelp",
+  "name": "KeyHelp",
+  "url": "https://www.keyweb.de/en/keyhelp/keyhelp/",
+  "credentials": [
+   {
+    "key": "KEYHELP_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "KEYHELP_BASE_URL",
+    "description": "Server URL"
+   }
+  ],
+  "additional": [
+   {
+    "key": "KEYHELP_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "KEYHELP_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "KEYHELP_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "KEYHELP_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "leaseweb",
+  "name": "Leaseweb",
+  "url": "https://www.leaseweb.com/en/",
+  "credentials": [
+   {
+    "key": "LEASEWEB_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "LEASEWEB_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "LEASEWEB_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "LEASEWEB_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "LEASEWEB_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "liara",
+  "name": "Liara",
+  "url": "https://liara.ir",
+  "credentials": [
+   {
+    "key": "LIARA_API_KEY",
+    "description": "The API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "LIARA_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "LIARA_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "LIARA_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "LIARA_TEAM_ID",
+    "description": "The team ID to access services in a team"
+   },
+   {
+    "key": "LIARA_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600)"
+   }
+  ]
+ },
+ {
+  "code": "limacity",
+  "name": "Lima-City",
+  "url": "https://www.lima-city.de",
+  "credentials": [
+   {
+    "key": "LIMACITY_API_KEY",
+    "description": "The API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "LIMACITY_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "LIMACITY_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 80)"
+   },
+   {
+    "key": "LIMACITY_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 480)"
+   },
+   {
+    "key": "LIMACITY_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 90)"
+   },
+   {
+    "key": "LIMACITY_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "linode",
+  "name": "Linode (v4)",
+  "url": "https://www.linode.com/",
+  "credentials": [
+   {
+    "key": "LINODE_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "LINODE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "LINODE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 15)"
+   },
+   {
+    "key": "LINODE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "LINODE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "liquidweb",
+  "name": "Liquid Web",
+  "url": "https://liquidweb.com",
+  "credentials": [
+   {
+    "key": "LWAPI_PASSWORD",
+    "description": "Liquid Web API Password"
+   },
+   {
+    "key": "LWAPI_USERNAME",
+    "description": "Liquid Web API Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "LWAPI_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 60)"
+   },
+   {
+    "key": "LWAPI_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "LWAPI_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "LWAPI_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   },
+   {
+    "key": "LWAPI_URL",
+    "description": "Liquid Web API endpoint"
+   },
+   {
+    "key": "LWAPI_ZONE",
+    "description": "DNS Zone"
+   }
+  ]
+ },
+ {
+  "code": "loopia",
+  "name": "Loopia",
+  "url": "https://loopia.com",
+  "credentials": [
+   {
+    "key": "LOOPIA_API_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "LOOPIA_API_USER",
+    "description": "API username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "LOOPIA_API_URL",
+    "description": "API endpoint. Ex: https://api.loopia.se/RPCSERV or https://api.loopia.rs/RPCSERV"
+   },
+   {
+    "key": "LOOPIA_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 60)"
+   },
+   {
+    "key": "LOOPIA_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2400)"
+   },
+   {
+    "key": "LOOPIA_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "LOOPIA_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "luadns",
+  "name": "LuaDNS",
+  "url": "https://luadns.com",
+  "credentials": [
+   {
+    "key": "LUADNS_API_TOKEN",
+    "description": "API token"
+   },
+   {
+    "key": "LUADNS_API_USERNAME",
+    "description": "Username (your email)"
+   }
+  ],
+  "additional": [
+   {
+    "key": "LUADNS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "LUADNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "LUADNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "LUADNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "mailinabox",
+  "name": "Mail-in-a-Box",
+  "url": "https://mailinabox.email",
+  "credentials": [
+   {
+    "key": "MAILINABOX_BASE_URL",
+    "description": "Base API URL (ex: https://box.example.com)"
+   },
+   {
+    "key": "MAILINABOX_EMAIL",
+    "description": "User email"
+   },
+   {
+    "key": "MAILINABOX_PASSWORD",
+    "description": "User password"
+   }
+  ],
+  "additional": [
+   {
+    "key": "MAILINABOX_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "MAILINABOX_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 4)"
+   },
+   {
+    "key": "MAILINABOX_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "manageengine",
+  "name": "ManageEngine CloudDNS",
+  "url": "https://clouddns.manageengine.com",
+  "credentials": [
+   {
+    "key": "MANAGEENGINE_CLIENT_ID",
+    "description": "Client ID"
+   },
+   {
+    "key": "MANAGEENGINE_CLIENT_SECRET",
+    "description": "Client Secret"
+   }
+  ],
+  "additional": [
+   {
+    "key": "MANAGEENGINE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "MANAGEENGINE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "MANAGEENGINE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "metaname",
+  "name": "Metaname",
+  "url": "https://metaname.net",
+  "credentials": [
+   {
+    "key": "METANAME_ACCOUNT_REFERENCE",
+    "description": "The four-digit reference of a Metaname account"
+   },
+   {
+    "key": "METANAME_API_KEY",
+    "description": "API Key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "METANAME_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "METANAME_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "METANAME_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "metaregistrar",
+  "name": "Metaregistrar",
+  "url": "https://metaregistrar.com/",
+  "credentials": [
+   {
+    "key": "METAREGISTRAR_API_TOKEN",
+    "description": "The API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "METAREGISTRAR_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "METAREGISTRAR_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "METAREGISTRAR_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "METAREGISTRAR_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "mijnhost",
+  "name": "mijn.host",
+  "url": "https://mijn.host/",
+  "credentials": [
+   {
+    "key": "MIJNHOST_API_KEY",
+    "description": "The API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "MIJNHOST_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "MIJNHOST_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "MIJNHOST_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "MIJNHOST_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   },
+   {
+    "key": "MIJNHOST_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "mittwald",
+  "name": "Mittwald",
+  "url": "https://www.mittwald.de/",
+  "credentials": [
+   {
+    "key": "MITTWALD_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "MITTWALD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "MITTWALD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "MITTWALD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "MITTWALD_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 120)"
+   },
+   {
+    "key": "MITTWALD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "myaddr",
+  "name": "myaddr.{tools,dev,io}",
+  "url": "https://myaddr.tools/",
+  "credentials": [
+   {
+    "key": "MYADDR_PRIVATE_KEYS_MAPPING",
+    "description": "Mapping between subdomains and private keys. The format is: `\u003csubdomain1\u003e:\u003cprivate_key1\u003e,\u003csubdomain2\u003e:\u003cprivate_key2\u003e,\u003csubdomain3\u003e:\u003cprivate_key3\u003e`"
+   }
+  ],
+  "additional": [
+   {
+    "key": "MYADDR_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "MYADDR_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "MYADDR_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "MYADDR_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 2)"
+   },
+   {
+    "key": "MYADDR_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "mydnsjp",
+  "name": "MyDNS.jp",
+  "url": "https://www.mydns.jp",
+  "credentials": [
+   {
+    "key": "MYDNSJP_MASTER_ID",
+    "description": "Master ID"
+   },
+   {
+    "key": "MYDNSJP_PASSWORD",
+    "description": "Password"
+   }
+  ],
+  "additional": [
+   {
+    "key": "MYDNSJP_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "MYDNSJP_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "MYDNSJP_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "mythicbeasts",
+  "name": "MythicBeasts",
+  "url": "https://www.mythic-beasts.com/",
+  "credentials": [
+   {
+    "key": "MYTHICBEASTS_PASSWORD",
+    "description": "Password"
+   },
+   {
+    "key": "MYTHICBEASTS_USERNAME",
+    "description": "User name"
+   }
+  ],
+  "additional": [
+   {
+    "key": "MYTHICBEASTS_API_ENDPOINT",
+    "description": "The endpoint for the API (must implement v2)"
+   },
+   {
+    "key": "MYTHICBEASTS_AUTH_API_ENDPOINT",
+    "description": "The endpoint for Mythic Beasts' Authentication"
+   },
+   {
+    "key": "MYTHICBEASTS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "MYTHICBEASTS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "MYTHICBEASTS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "MYTHICBEASTS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "namedotcom",
+  "name": "Name.com",
+  "url": "https://www.name.com",
+  "credentials": [
+   {
+    "key": "NAMECOM_API_TOKEN",
+    "description": "API token"
+   },
+   {
+    "key": "NAMECOM_USERNAME",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NAMECOM_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "NAMECOM_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 20)"
+   },
+   {
+    "key": "NAMECOM_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 900)"
+   },
+   {
+    "key": "NAMECOM_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "namecheap",
+  "name": "Namecheap",
+  "url": "https://www.namecheap.com",
+  "credentials": [
+   {
+    "key": "NAMECHEAP_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "NAMECHEAP_API_USER",
+    "description": "API user"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NAMECHEAP_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 60)"
+   },
+   {
+    "key": "NAMECHEAP_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 15)"
+   },
+   {
+    "key": "NAMECHEAP_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 3600)"
+   },
+   {
+    "key": "NAMECHEAP_SANDBOX",
+    "description": "Activate the sandbox (boolean)"
+   },
+   {
+    "key": "NAMECHEAP_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "namesilo",
+  "name": "Namesilo",
+  "url": "https://www.namesilo.com/",
+  "credentials": [
+   {
+    "key": "NAMESILO_API_KEY",
+    "description": "Client ID"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NAMESILO_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "NAMESILO_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60), it is better to set larger than 15 minutes"
+   },
+   {
+    "key": "NAMESILO_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600), should be in [3600, 2592000]"
+   }
+  ]
+ },
+ {
+  "code": "nearlyfreespeech",
+  "name": "NearlyFreeSpeech.NET",
+  "url": "https://nearlyfreespeech.net/",
+  "credentials": [
+   {
+    "key": "NEARLYFREESPEECH_API_KEY",
+    "description": "API Key for API requests"
+   },
+   {
+    "key": "NEARLYFREESPEECH_LOGIN",
+    "description": "Username for API requests"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NEARLYFREESPEECH_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "NEARLYFREESPEECH_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "NEARLYFREESPEECH_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "NEARLYFREESPEECH_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   },
+   {
+    "key": "NEARLYFREESPEECH_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600)"
+   }
+  ]
+ },
+ {
+  "code": "neodigit",
+  "name": "Neodigit",
+  "url": "https://www.neodigit.net",
+  "credentials": [
+   {
+    "key": "NEODIGIT_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NEODIGIT_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "NEODIGIT_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "NEODIGIT_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   },
+   {
+    "key": "NEODIGIT_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "netcup",
+  "name": "Netcup",
+  "url": "https://www.netcup.eu/",
+  "credentials": [
+   {
+    "key": "NETCUP_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "NETCUP_API_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "NETCUP_CUSTOMER_NUMBER",
+    "description": "Customer number"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NETCUP_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "NETCUP_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 30)"
+   },
+   {
+    "key": "NETCUP_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 900)"
+   }
+  ]
+ },
+ {
+  "code": "netlify",
+  "name": "Netlify",
+  "url": "https://www.netlify.com",
+  "credentials": [
+   {
+    "key": "NETLIFY_TOKEN",
+    "description": "Token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NETLIFY_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "NETLIFY_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "NETLIFY_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "NETLIFY_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "netnod",
+  "name": "Netnod",
+  "url": "https://www.netnod.se/dns/",
+  "credentials": [
+   {
+    "key": "NETNOD_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NETNOD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "NETNOD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "NETNOD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "NETNOD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "nicmanager",
+  "name": "Nicmanager",
+  "url": "https://www.nicmanager.com/",
+  "credentials": [
+   {
+    "key": "NICMANAGER_API_EMAIL",
+    "description": "Email-based login"
+   },
+   {
+    "key": "NICMANAGER_API_LOGIN",
+    "description": "Login, used for Username-based login"
+   },
+   {
+    "key": "NICMANAGER_API_PASSWORD",
+    "description": "Password, always required"
+   },
+   {
+    "key": "NICMANAGER_API_USERNAME",
+    "description": "Username, used for Username-based login"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NICMANAGER_API_MODE",
+    "description": "mode: 'anycast' or 'zones' (for FreeDNS) (default: 'anycast')"
+   },
+   {
+    "key": "NICMANAGER_API_OTP",
+    "description": "TOTP Secret (optional)"
+   },
+   {
+    "key": "NICMANAGER_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "NICMANAGER_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "NICMANAGER_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   },
+   {
+    "key": "NICMANAGER_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 900)"
+   }
+  ]
+ },
+ {
+  "code": "nifcloud",
+  "name": "NIFCloud",
+  "url": "https://www.nifcloud.com/",
+  "credentials": [
+   {
+    "key": "NIFCLOUD_ACCESS_KEY_ID",
+    "description": "Access key"
+   },
+   {
+    "key": "NIFCLOUD_SECRET_ACCESS_KEY",
+    "description": "Secret access key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NIFCLOUD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "NIFCLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "NIFCLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "NIFCLOUD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "njalla",
+  "name": "Njalla",
+  "url": "https://njal.la",
+  "credentials": [
+   {
+    "key": "NJALLA_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NJALLA_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "NJALLA_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "NJALLA_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "NJALLA_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "nodion",
+  "name": "Nodion",
+  "url": "https://www.nodion.com",
+  "credentials": [
+   {
+    "key": "NODION_API_TOKEN",
+    "description": "The API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NODION_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "NODION_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "NODION_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "NODION_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "ns1",
+  "name": "NS1",
+  "url": "https://ns1.com",
+  "credentials": [
+   {
+    "key": "NS1_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NS1_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "NS1_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "NS1_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "NS1_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "octenium",
+  "name": "Octenium",
+  "url": "https://octenium.com/",
+  "credentials": [
+   {
+    "key": "OCTENIUM_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "OCTENIUM_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "OCTENIUM_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "OCTENIUM_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "OCTENIUM_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "onlinenet",
+  "name": "Online.net",
+  "url": "https://online.net/",
+  "credentials": [
+   {
+    "key": "ONLINENET_API_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ONLINENET_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ONLINENET_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 15)"
+   },
+   {
+    "key": "ONLINENET_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 240)"
+   },
+   {
+    "key": "ONLINENET_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "otc",
+  "name": "Open Telekom Cloud",
+  "url": "https://cloud.telekom.de/en",
+  "credentials": [
+   {
+    "key": "OTC_DOMAIN_NAME",
+    "description": "Domain name"
+   },
+   {
+    "key": "OTC_PASSWORD",
+    "description": "Password"
+   },
+   {
+    "key": "OTC_PROJECT_NAME",
+    "description": "Project name"
+   },
+   {
+    "key": "OTC_USER_NAME",
+    "description": "User name"
+   }
+  ],
+  "additional": [
+   {
+    "key": "OTC_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "OTC_IDENTITY_ENDPOINT",
+    "description": "Identity endpoint URL (default: https://iam.eu-de.otc.t-systems.com:443/v3/auth/tokens)"
+   },
+   {
+    "key": "OTC_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "OTC_PRIVATE_ZONE",
+    "description": "Set to true to use private zones only (default: use public zones only)"
+   },
+   {
+    "key": "OTC_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "OTC_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   },
+   {
+    "key": "OTC_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "oraclecloud",
+  "name": "Oracle Cloud",
+  "url": "https://cloud.oracle.com/home",
+  "credentials": [
+   {
+    "key": "OCI_COMPARTMENT_OCID",
+    "description": "Compartment OCID"
+   },
+   {
+    "key": "OCI_FINGERPRINT",
+    "description": "Public key fingerprint (ignored if `OCI_AUTH_TYPE` is not empty)"
+   },
+   {
+    "key": "OCI_PRIVATE_KEY_PASSWORD",
+    "description": "Private key password (ignored if `OCI_AUTH_TYPE` is not empty)"
+   },
+   {
+    "key": "OCI_PRIVATE_KEY_PATH",
+    "description": "Private key file (ignored if `OCI_AUTH_TYPE` is not empty)"
+   },
+   {
+    "key": "OCI_REGION",
+    "description": "Region (it can be empty if `OCI_AUTH_TYPE` is not empty)."
+   },
+   {
+    "key": "OCI_TENANCY_OCID",
+    "description": "Tenancy OCID (ignored if `OCI_AUTH_TYPE` is not empty)"
+   },
+   {
+    "key": "OCI_USER_OCID",
+    "description": "User OCID (ignored if `OCI_AUTH_TYPE` is not empty)"
+   }
+  ],
+  "additional": [
+   {
+    "key": "OCI_AUTH_TYPE",
+    "description": "Authorization type. Possible values: 'instance_principal', 'user_principal', ''. (Default: '')"
+   },
+   {
+    "key": "OCI_CONFIG_FILE",
+    "description": "Path to the configuration file. (only for `OCI_AUTH_TYPE=user_principal`)"
+   },
+   {
+    "key": "OCI_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 60)"
+   },
+   {
+    "key": "OCI_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "OCI_PROFILE",
+    "description": "Profile name. (only for `OCI_AUTH_TYPE=user_principal`)"
+   },
+   {
+    "key": "OCI_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "OCI_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   },
+   {
+    "key": "TF_VAR_fingerprint",
+    "description": "Alias on `OCI_FINGERPRINT`"
+   },
+   {
+    "key": "TF_VAR_private_key_path",
+    "description": "Alias on `OCI_PRIVATE_KEY_PATH`"
+   },
+   {
+    "key": "TF_VAR_region",
+    "description": "Alias on `OCI_REGION`"
+   },
+   {
+    "key": "TF_VAR_tenancy_ocid",
+    "description": "Alias on `OCI_TENANCY_OCID`"
+   },
+   {
+    "key": "TF_VAR_user_ocid",
+    "description": "Alias on `OCI_USER_OCID`"
+   }
+  ]
+ },
+ {
+  "code": "ovh",
+  "name": "OVH",
+  "url": "https://www.ovh.com/",
+  "credentials": [
+   {
+    "key": "OVH_ACCESS_TOKEN",
+    "description": "Access token"
+   },
+   {
+    "key": "OVH_APPLICATION_KEY",
+    "description": "Application key (Application Key authentication)"
+   },
+   {
+    "key": "OVH_APPLICATION_SECRET",
+    "description": "Application secret (Application Key authentication)"
+   },
+   {
+    "key": "OVH_CLIENT_ID",
+    "description": "Client ID (OAuth2)"
+   },
+   {
+    "key": "OVH_CLIENT_SECRET",
+    "description": "Client secret (OAuth2)"
+   },
+   {
+    "key": "OVH_CONSUMER_KEY",
+    "description": "Consumer key (Application Key authentication)"
+   },
+   {
+    "key": "OVH_ENDPOINT",
+    "description": "Endpoint URL (ovh-eu or ovh-ca)"
+   }
+  ],
+  "additional": [
+   {
+    "key": "OVH_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 180)"
+   },
+   {
+    "key": "OVH_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "OVH_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "OVH_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "plesk",
+  "name": "plesk.com",
+  "url": "https://www.plesk.com/",
+  "credentials": [
+   {
+    "key": "PLESK_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "PLESK_SERVER_BASE_URL",
+    "description": "Base URL of the server (ex: https://plesk.myserver.com:8443)"
+   },
+   {
+    "key": "PLESK_USERNAME",
+    "description": "API username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "PLESK_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "PLESK_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "PLESK_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "PLESK_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "porkbun",
+  "name": "Porkbun",
+  "url": "https://porkbun.com/",
+  "credentials": [
+   {
+    "key": "PORKBUN_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "PORKBUN_SECRET_API_KEY",
+    "description": "secret API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "PORKBUN_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "PORKBUN_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "PORKBUN_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 600)"
+   },
+   {
+    "key": "PORKBUN_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "pdns",
+  "name": "PowerDNS",
+  "url": "https://www.powerdns.com/",
+  "credentials": [
+   {
+    "key": "PDNS_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "PDNS_API_URL",
+    "description": "API URL"
+   }
+  ],
+  "additional": [
+   {
+    "key": "PDNS_API_VERSION",
+    "description": "Skip API version autodetection and use the provided version number."
+   },
+   {
+    "key": "PDNS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "PDNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "PDNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "PDNS_SERVER_NAME",
+    "description": "Name of the server in the URL, 'localhost' by default"
+   },
+   {
+    "key": "PDNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "rackspace",
+  "name": "Rackspace",
+  "url": "https://www.rackspace.com/",
+  "credentials": [
+   {
+    "key": "RACKSPACE_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "RACKSPACE_USER",
+    "description": "API user"
+   }
+  ],
+  "additional": [
+   {
+    "key": "RACKSPACE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "RACKSPACE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 3)"
+   },
+   {
+    "key": "RACKSPACE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "RACKSPACE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "rainyun",
+  "name": "Rain Yun/雨云",
+  "url": "https://www.rainyun.com",
+  "credentials": [
+   {
+    "key": "RAINYUN_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "RAINYUN_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "RAINYUN_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "RAINYUN_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "RAINYUN_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "rcodezero",
+  "name": "RcodeZero",
+  "url": "https://www.rcodezero.at/",
+  "credentials": [
+   {
+    "key": "RCODEZERO_API_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "RCODEZERO_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "RCODEZERO_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "RCODEZERO_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 240)"
+   },
+   {
+    "key": "RCODEZERO_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "regru",
+  "name": "reg.ru",
+  "url": "https://www.reg.ru/",
+  "credentials": [
+   {
+    "key": "REGRU_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "REGRU_USERNAME",
+    "description": "API username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "REGRU_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "REGRU_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "REGRU_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "REGRU_TLS_CERT",
+    "description": "authentication certificate"
+   },
+   {
+    "key": "REGRU_TLS_KEY",
+    "description": "authentication private key"
+   },
+   {
+    "key": "REGRU_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "regfish",
+  "name": "Regfish",
+  "url": "https://regfish.de/",
+  "credentials": [
+   {
+    "key": "REGFISH_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "REGFISH_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "REGFISH_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "REGFISH_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "REGFISH_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "rimuhosting",
+  "name": "RimuHosting",
+  "url": "https://rimuhosting.com",
+  "credentials": [
+   {
+    "key": "RIMUHOSTING_API_KEY",
+    "description": "User API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "RIMUHOSTING_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "RIMUHOSTING_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "RIMUHOSTING_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "RIMUHOSTING_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600)"
+   }
+  ]
+ },
+ {
+  "code": "nicru",
+  "name": "RU CENTER",
+  "url": "https://nic.ru/",
+  "credentials": [
+   {
+    "key": "NICRU_PASSWORD",
+    "description": "Password for an account in RU CENTER"
+   },
+   {
+    "key": "NICRU_SECRET",
+    "description": "Secret for application in DNS-hosting RU CENTER"
+   },
+   {
+    "key": "NICRU_SERVICE_ID",
+    "description": "Service ID for application in DNS-hosting RU CENTER"
+   },
+   {
+    "key": "NICRU_SERVICE_NAME",
+    "description": "Service Name for DNS-hosting RU CENTER"
+   },
+   {
+    "key": "NICRU_USER",
+    "description": "Agreement for an account in RU CENTER"
+   }
+  ],
+  "additional": [
+   {
+    "key": "NICRU_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 60)"
+   },
+   {
+    "key": "NICRU_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 600)"
+   },
+   {
+    "key": "NICRU_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 30)"
+   }
+  ]
+ },
+ {
+  "code": "sakuracloud",
+  "name": "Sakura Cloud",
+  "url": "https://cloud.sakura.ad.jp/",
+  "credentials": [
+   {
+    "key": "SAKURACLOUD_ACCESS_TOKEN",
+    "description": "Access token"
+   },
+   {
+    "key": "SAKURACLOUD_ACCESS_TOKEN_SECRET",
+    "description": "Access token secret"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SAKURACLOUD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "SAKURACLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "SAKURACLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "SAKURACLOUD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "scaleway",
+  "name": "Scaleway",
+  "url": "https://developers.scaleway.com/",
+  "credentials": [
+   {
+    "key": "SCW_PROJECT_ID",
+    "description": "Project to use (optional)"
+   },
+   {
+    "key": "SCW_SECRET_KEY",
+    "description": "Secret key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SCW_ACCESS_KEY",
+    "description": "Access key"
+   },
+   {
+    "key": "SCW_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "SCW_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "SCW_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "SCW_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "selectel",
+  "name": "Selectel",
+  "url": "https://kb.selectel.com/",
+  "credentials": [
+   {
+    "key": "SELECTEL_API_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SELECTEL_BASE_URL",
+    "description": "API endpoint URL"
+   },
+   {
+    "key": "SELECTEL_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "SELECTEL_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "SELECTEL_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "SELECTEL_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "selectelv2",
+  "name": "Selectel v2",
+  "url": "https://selectel.ru",
+  "credentials": [
+   {
+    "key": "SELECTELV2_ACCOUNT_ID",
+    "description": "Selectel account ID (INT)"
+   },
+   {
+    "key": "SELECTELV2_PASSWORD",
+    "description": "Openstack username's password"
+   },
+   {
+    "key": "SELECTELV2_PROJECT_ID",
+    "description": "Cloud project ID (UUID)"
+   },
+   {
+    "key": "SELECTELV2_USERNAME",
+    "description": "Openstack username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SELECTELV2_AUTH_REGION",
+    "description": "Location for auth endpoint like ResellAPI or Keystone (default: 'ru-1')"
+   },
+   {
+    "key": "SELECTELV2_AUTH_URL",
+    "description": "Identity endpoint (defaul: 'https://cloud.api.selcloud.ru/identity/v3/')"
+   },
+   {
+    "key": "SELECTELV2_BASE_URL",
+    "description": "API endpoint URL"
+   },
+   {
+    "key": "SELECTELV2_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "SELECTELV2_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 5)"
+   },
+   {
+    "key": "SELECTELV2_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "SELECTELV2_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   },
+   {
+    "key": "SELECTELV2_USER_DOMAIN_NAME",
+    "description": "To specify the domain name (account ID) where the user is located. (default: SELECTELV2_ACCOUNT_ID)"
+   }
+  ]
+ },
+ {
+  "code": "selfhostde",
+  "name": "SelfHost.(de|eu)",
+  "url": "https://www.selfhost.de",
+  "credentials": [
+   {
+    "key": "SELFHOSTDE_PASSWORD",
+    "description": "Password"
+   },
+   {
+    "key": "SELFHOSTDE_RECORDS_MAPPING",
+    "description": "Record IDs mapping with domains (ex: example.com:123:456,example.org:789,foo.example.com:147)"
+   },
+   {
+    "key": "SELFHOSTDE_USERNAME",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SELFHOSTDE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "SELFHOSTDE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 30)"
+   },
+   {
+    "key": "SELFHOSTDE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 240)"
+   },
+   {
+    "key": "SELFHOSTDE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "servercow",
+  "name": "Servercow",
+  "url": "https://servercow.de/",
+  "credentials": [
+   {
+    "key": "SERVERCOW_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "SERVERCOW_USERNAME",
+    "description": "API username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SERVERCOW_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "SERVERCOW_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "SERVERCOW_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "SERVERCOW_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "shellrent",
+  "name": "Shellrent",
+  "url": "https://www.shellrent.com/",
+  "credentials": [
+   {
+    "key": "SHELLRENT_TOKEN",
+    "description": "Token"
+   },
+   {
+    "key": "SHELLRENT_USERNAME",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SHELLRENT_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "SHELLRENT_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "SHELLRENT_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   },
+   {
+    "key": "SHELLRENT_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600)"
+   }
+  ]
+ },
+ {
+  "code": "simply",
+  "name": "Simply.com",
+  "url": "https://www.simply.com/en/domains/",
+  "credentials": [
+   {
+    "key": "SIMPLY_ACCOUNT_NAME",
+    "description": "Account name"
+   },
+   {
+    "key": "SIMPLY_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SIMPLY_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "SIMPLY_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "SIMPLY_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   },
+   {
+    "key": "SIMPLY_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "sonic",
+  "name": "Sonic",
+  "url": "https://www.sonic.com/",
+  "credentials": [
+   {
+    "key": "SONIC_API_KEY",
+    "description": "API Key"
+   },
+   {
+    "key": "SONIC_USER_ID",
+    "description": "User ID"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SONIC_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "SONIC_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "SONIC_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "SONIC_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   },
+   {
+    "key": "SONIC_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "spaceship",
+  "name": "Spaceship",
+  "url": "https://www.spaceship.com/",
+  "credentials": [
+   {
+    "key": "SPACESHIP_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "SPACESHIP_API_SECRET",
+    "description": "API secret"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SPACESHIP_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "SPACESHIP_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "SPACESHIP_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "SPACESHIP_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "stackpath",
+  "name": "Stackpath",
+  "url": "https://www.stackpath.com/",
+  "credentials": [
+   {
+    "key": "STACKPATH_CLIENT_ID",
+    "description": "Client ID"
+   },
+   {
+    "key": "STACKPATH_CLIENT_SECRET",
+    "description": "Client secret"
+   },
+   {
+    "key": "STACKPATH_STACK_ID",
+    "description": "Stack ID"
+   }
+  ],
+  "additional": [
+   {
+    "key": "STACKPATH_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "STACKPATH_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "STACKPATH_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "syse",
+  "name": "Syse",
+  "url": "https://www.syse.no/",
+  "credentials": [
+   {
+    "key": "SYSE_CREDENTIALS",
+    "description": "Comma-separated list of `zone:password` credential pairs"
+   }
+  ],
+  "additional": [
+   {
+    "key": "SYSE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "SYSE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "SYSE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 1200)"
+   },
+   {
+    "key": "SYSE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "technitium",
+  "name": "Technitium",
+  "url": "https://technitium.com/",
+  "credentials": [
+   {
+    "key": "TECHNITIUM_API_TOKEN",
+    "description": "API token"
+   },
+   {
+    "key": "TECHNITIUM_SERVER_BASE_URL",
+    "description": "Server base URL"
+   }
+  ],
+  "additional": [
+   {
+    "key": "TECHNITIUM_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "TECHNITIUM_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "TECHNITIUM_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "TECHNITIUM_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "tencentcloud",
+  "name": "Tencent Cloud DNS",
+  "url": "https://cloud.tencent.com/product/dns",
+  "credentials": [
+   {
+    "key": "TENCENTCLOUD_SECRET_ID",
+    "description": "Access key ID"
+   },
+   {
+    "key": "TENCENTCLOUD_SECRET_KEY",
+    "description": "Access Key secret"
+   }
+  ],
+  "additional": [
+   {
+    "key": "TENCENTCLOUD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "TENCENTCLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "TENCENTCLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "TENCENTCLOUD_REGION",
+    "description": "Region"
+   },
+   {
+    "key": "TENCENTCLOUD_SESSION_TOKEN",
+    "description": "Access Key token"
+   },
+   {
+    "key": "TENCENTCLOUD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "edgeone",
+  "name": "Tencent EdgeOne",
+  "url": "https://edgeone.ai",
+  "credentials": [
+   {
+    "key": "EDGEONE_SECRET_ID",
+    "description": "Access key ID"
+   },
+   {
+    "key": "EDGEONE_SECRET_KEY",
+    "description": "Access Key secret"
+   }
+  ],
+  "additional": [
+   {
+    "key": "EDGEONE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "EDGEONE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 30)"
+   },
+   {
+    "key": "EDGEONE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 1200)"
+   },
+   {
+    "key": "EDGEONE_REGION",
+    "description": "Region"
+   },
+   {
+    "key": "EDGEONE_SESSION_TOKEN",
+    "description": "Access Key token"
+   },
+   {
+    "key": "EDGEONE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   },
+   {
+    "key": "EDGEONE_ZONES_MAPPING",
+    "description": "Mapping between DNS zones and site IDs. (ex: 'example.org:id1,example.com:id2')"
+   }
+  ]
+ },
+ {
+  "code": "timewebcloud",
+  "name": "Timeweb Cloud",
+  "url": "https://timeweb.cloud/",
+  "credentials": [
+   {
+    "key": "TIMEWEBCLOUD_AUTH_TOKEN",
+    "description": "Authentication token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "TIMEWEBCLOUD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 10)"
+   },
+   {
+    "key": "TIMEWEBCLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "TIMEWEBCLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "todaynic",
+  "name": "TodayNIC/时代互联",
+  "url": "https://www.todaynic.com/",
+  "credentials": [
+   {
+    "key": "TODAYNIC_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "TODAYNIC_AUTH_USER_ID",
+    "description": "account ID"
+   }
+  ],
+  "additional": [
+   {
+    "key": "TODAYNIC_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "TODAYNIC_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "TODAYNIC_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "TODAYNIC_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "transip",
+  "name": "TransIP",
+  "url": "https://www.transip.nl/",
+  "credentials": [
+   {
+    "key": "TRANSIP_ACCOUNT_NAME",
+    "description": "Account name"
+   },
+   {
+    "key": "TRANSIP_PRIVATE_KEY_PATH",
+    "description": "Private key path"
+   }
+  ],
+  "additional": [
+   {
+    "key": "TRANSIP_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "TRANSIP_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "TRANSIP_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 600)"
+   },
+   {
+    "key": "TRANSIP_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 10)"
+   }
+  ]
+ },
+ {
+  "code": "ucloud",
+  "name": "UCloud",
+  "url": "https://www.ucloud.cn/",
+  "credentials": [
+   {
+    "key": "UCLOUD_PRIVATE_KEY",
+    "description": "Private key"
+   },
+   {
+    "key": "UCLOUD_PUBLIC_KEY",
+    "description": "Public key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "UCLOUD_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "UCLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "UCLOUD_PROJECT_ID",
+    "description": "Project ID"
+   },
+   {
+    "key": "UCLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "UCLOUD_REGION",
+    "description": "Region"
+   },
+   {
+    "key": "UCLOUD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "ultradns",
+  "name": "Ultradns",
+  "url": "https://vercara.com/authoritative-dns",
+  "credentials": [
+   {
+    "key": "ULTRADNS_PASSWORD",
+    "description": "API Password"
+   },
+   {
+    "key": "ULTRADNS_USERNAME",
+    "description": "API Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ULTRADNS_ENDPOINT",
+    "description": "API endpoint URL, defaults to https://api.ultradns.com/"
+   },
+   {
+    "key": "ULTRADNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 4)"
+   },
+   {
+    "key": "ULTRADNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "ULTRADNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "uniteddomains",
+  "name": "United-Domains",
+  "url": "https://www.united-domains.de/",
+  "credentials": [
+   {
+    "key": "UNITEDDOMAINS_API_KEY",
+    "description": "API key `\u003cprefix\u003e.\u003csecret\u003e` https://www.united-domains.de/help/faq-article/getting-started-with-the-united-domains-dns-api/"
+   }
+  ],
+  "additional": [
+   {
+    "key": "UNITEDDOMAINS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "UNITEDDOMAINS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "UNITEDDOMAINS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 900)"
+   },
+   {
+    "key": "UNITEDDOMAINS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "variomedia",
+  "name": "Variomedia",
+  "url": "https://www.variomedia.de/",
+  "credentials": [
+   {
+    "key": "VARIOMEDIA_API_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "VARIOMEDIA_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "VARIOMEDIA_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "VARIOMEDIA_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "VARIOMEDIA_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   },
+   {
+    "key": "VARIOMEDIA_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "vegadns",
+  "name": "VegaDNS",
+  "url": "https://github.com/shupp/VegaDNS-API",
+  "credentials": [
+   {
+    "key": "SECRET_VEGADNS_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "SECRET_VEGADNS_SECRET",
+    "description": "API secret"
+   },
+   {
+    "key": "VEGADNS_URL",
+    "description": "API endpoint URL"
+   }
+  ],
+  "additional": [
+   {
+    "key": "VEGADNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 60)"
+   },
+   {
+    "key": "VEGADNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 720)"
+   },
+   {
+    "key": "VEGADNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 10)"
+   }
+  ]
+ },
+ {
+  "code": "vercel",
+  "name": "Vercel",
+  "url": "https://vercel.com",
+  "credentials": [
+   {
+    "key": "VERCEL_API_TOKEN",
+    "description": "Authentication token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "VERCEL_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "VERCEL_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 5)"
+   },
+   {
+    "key": "VERCEL_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "VERCEL_TEAM_ID",
+    "description": "Team ID (ex: team_xxxxxxxxxxxxxxxxxxxxxxxx)"
+   },
+   {
+    "key": "VERCEL_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "versio",
+  "name": "Versio.[nl|eu|uk]",
+  "url": "https://www.versio.nl/domeinnamen",
+  "credentials": [
+   {
+    "key": "VERSIO_PASSWORD",
+    "description": "Basic authentication password"
+   },
+   {
+    "key": "VERSIO_USERNAME",
+    "description": "Basic authentication username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "VERSIO_ENDPOINT",
+    "description": "The endpoint URL of the API Server"
+   },
+   {
+    "key": "VERSIO_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "VERSIO_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 5)"
+   },
+   {
+    "key": "VERSIO_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "VERSIO_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   },
+   {
+    "key": "VERSIO_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "vinyldns",
+  "name": "VinylDNS",
+  "url": "https://www.vinyldns.io",
+  "credentials": [
+   {
+    "key": "VINYLDNS_ACCESS_KEY",
+    "description": "The VinylDNS API key"
+   },
+   {
+    "key": "VINYLDNS_HOST",
+    "description": "The VinylDNS API URL"
+   },
+   {
+    "key": "VINYLDNS_SECRET_KEY",
+    "description": "The VinylDNS API Secret key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "VINYLDNS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "VINYLDNS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 4)"
+   },
+   {
+    "key": "VINYLDNS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "VINYLDNS_QUOTE_VALUE",
+    "description": "Adds quotes around the TXT record value (Default: false)"
+   },
+   {
+    "key": "VINYLDNS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 30)"
+   }
+  ]
+ },
+ {
+  "code": "virtualname",
+  "name": "Virtualname",
+  "url": "https://www.virtualname.es/",
+  "credentials": [
+   {
+    "key": "VIRTUALNAME_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "VIRTUALNAME_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "VIRTUALNAME_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "VIRTUALNAME_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   },
+   {
+    "key": "VIRTUALNAME_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "vkcloud",
+  "name": "VK Cloud",
+  "url": "https://mcs.mail.ru/",
+  "credentials": [
+   {
+    "key": "VK_CLOUD_PASSWORD",
+    "description": "Password for VK Cloud account"
+   },
+   {
+    "key": "VK_CLOUD_PROJECT_ID",
+    "description": "String ID of project in VK Cloud"
+   },
+   {
+    "key": "VK_CLOUD_USERNAME",
+    "description": "Email of VK Cloud account"
+   }
+  ],
+  "additional": [
+   {
+    "key": "VK_CLOUD_DNS_ENDPOINT",
+    "description": "URL of DNS API. Defaults to https://mcs.mail.ru/public-dns but can be changed for usage with private clouds"
+   },
+   {
+    "key": "VK_CLOUD_DOMAIN_NAME",
+    "description": "Openstack users domain name. Defaults to `users` but can be changed for usage with private clouds"
+   },
+   {
+    "key": "VK_CLOUD_IDENTITY_ENDPOINT",
+    "description": "URL of OpenStack Auth API, Defaults to https://infra.mail.ru:35357/v3/ but can be changed for usage with private clouds"
+   },
+   {
+    "key": "VK_CLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "VK_CLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "VK_CLOUD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "volcengine",
+  "name": "Volcano Engine/火山引擎",
+  "url": "https://www.volcengine.com/",
+  "credentials": [
+   {
+    "key": "VOLC_ACCESSKEY",
+    "description": "Access Key ID (AK)"
+   },
+   {
+    "key": "VOLC_SECRETKEY",
+    "description": "Secret Access Key (SK)"
+   }
+  ],
+  "additional": [
+   {
+    "key": "VOLC_HOST",
+    "description": "API host"
+   },
+   {
+    "key": "VOLC_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 15)"
+   },
+   {
+    "key": "VOLC_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "VOLC_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 240)"
+   },
+   {
+    "key": "VOLC_REGION",
+    "description": "Region"
+   },
+   {
+    "key": "VOLC_SCHEME",
+    "description": "API scheme"
+   },
+   {
+    "key": "VOLC_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "vscale",
+  "name": "Vscale",
+  "url": "https://vscale.io/",
+  "credentials": [
+   {
+    "key": "VSCALE_API_TOKEN",
+    "description": "API token"
+   }
+  ],
+  "additional": [
+   {
+    "key": "VSCALE_BASE_URL",
+    "description": "API endpoint URL"
+   },
+   {
+    "key": "VSCALE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "VSCALE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "VSCALE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "VSCALE_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "vultr",
+  "name": "Vultr",
+  "url": "https://www.vultr.com/",
+  "credentials": [
+   {
+    "key": "VULTR_API_KEY",
+    "description": "API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "VULTR_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "VULTR_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "VULTR_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "VULTR_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "webnamesca",
+  "name": "webnames.ca",
+  "url": "https://www.webnames.ca/",
+  "credentials": [
+   {
+    "key": "WEBNAMESCA_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "WEBNAMESCA_API_USER",
+    "description": "API username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "WEBNAMESCA_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "WEBNAMESCA_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "WEBNAMESCA_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "WEBNAMESCA_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 120)"
+   }
+  ]
+ },
+ {
+  "code": "webnames",
+  "name": "webnames.ru",
+  "url": "https://www.webnames.ru/",
+  "credentials": [
+   {
+    "key": "WEBNAMESRU_API_KEY",
+    "description": "Domain API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "WEBNAMESRU_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "WEBNAMESRU_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "WEBNAMESRU_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "websupport",
+  "name": "Websupport",
+  "url": "https://websupport.sk",
+  "credentials": [
+   {
+    "key": "WEBSUPPORT_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "WEBSUPPORT_SECRET",
+    "description": "API secret"
+   }
+  ],
+  "additional": [
+   {
+    "key": "WEBSUPPORT_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "WEBSUPPORT_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "WEBSUPPORT_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "WEBSUPPORT_SEQUENCE_INTERVAL",
+    "description": "Time between sequential requests in seconds (Default: 60)"
+   },
+   {
+    "key": "WEBSUPPORT_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 600)"
+   }
+  ]
+ },
+ {
+  "code": "wedos",
+  "name": "WEDOS",
+  "url": "https://www.wedos.com",
+  "credentials": [
+   {
+    "key": "WEDOS_USERNAME",
+    "description": "Username is the same as for the admin account"
+   },
+   {
+    "key": "WEDOS_WAPI_PASSWORD",
+    "description": "Password needs to be generated and IP allowed in the admin interface"
+   }
+  ],
+  "additional": [
+   {
+    "key": "WEDOS_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "WEDOS_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "WEDOS_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 600)"
+   },
+   {
+    "key": "WEDOS_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "westcn",
+  "name": "West.cn/西部数码",
+  "url": "https://www.west.cn",
+  "credentials": [
+   {
+    "key": "WESTCN_PASSWORD",
+    "description": "API password"
+   },
+   {
+    "key": "WESTCN_USERNAME",
+    "description": "Username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "WESTCN_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "WESTCN_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 10)"
+   },
+   {
+    "key": "WESTCN_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 120)"
+   },
+   {
+    "key": "WESTCN_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "yandex360",
+  "name": "Yandex 360",
+  "url": "https://360.yandex.ru",
+  "credentials": [
+   {
+    "key": "YANDEX360_OAUTH_TOKEN",
+    "description": "The OAuth Token"
+   },
+   {
+    "key": "YANDEX360_ORG_ID",
+    "description": "The organization ID"
+   }
+  ],
+  "additional": [
+   {
+    "key": "YANDEX360_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "YANDEX360_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "YANDEX360_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "YANDEX360_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 21600)"
+   }
+  ]
+ },
+ {
+  "code": "yandexcloud",
+  "name": "Yandex Cloud",
+  "url": "https://cloud.yandex.com",
+  "credentials": [
+   {
+    "key": "YANDEX_CLOUD_FOLDER_ID",
+    "description": "The string id of folder (aka project) in Yandex Cloud"
+   },
+   {
+    "key": "YANDEX_CLOUD_IAM_TOKEN",
+    "description": "The base64 encoded json which contains information about iam token of service account with `dns.admin` permissions"
+   }
+  ],
+  "additional": [
+   {
+    "key": "YANDEX_CLOUD_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "YANDEX_CLOUD_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "YANDEX_CLOUD_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "yandex",
+  "name": "Yandex PDD",
+  "url": "https://pdd.yandex.com",
+  "credentials": [
+   {
+    "key": "YANDEX_PDD_TOKEN",
+    "description": "Basic authentication username"
+   }
+  ],
+  "additional": [
+   {
+    "key": "YANDEX_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "YANDEX_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "YANDEX_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "YANDEX_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 21600)"
+   }
+  ]
+ },
+ {
+  "code": "zoneee",
+  "name": "Zone.ee",
+  "url": "https://www.zone.ee/",
+  "credentials": [
+   {
+    "key": "ZONEEE_API_KEY",
+    "description": "API key"
+   },
+   {
+    "key": "ZONEEE_API_USER",
+    "description": "API user"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ZONEEE_ENDPOINT",
+    "description": "API endpoint URL"
+   },
+   {
+    "key": "ZONEEE_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ZONEEE_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 5)"
+   },
+   {
+    "key": "ZONEEE_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 300)"
+   }
+  ]
+ },
+ {
+  "code": "zoneedit",
+  "name": "ZoneEdit",
+  "url": "https://www.zoneedit.com",
+  "credentials": [
+   {
+    "key": "ZONEEDIT_AUTH_TOKEN",
+    "description": "Authentication token"
+   },
+   {
+    "key": "ZONEEDIT_USER",
+    "description": "User ID"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ZONEEDIT_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ZONEEDIT_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ZONEEDIT_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   }
+  ]
+ },
+ {
+  "code": "zonomi",
+  "name": "Zonomi",
+  "url": "https://zonomi.com",
+  "credentials": [
+   {
+    "key": "ZONOMI_API_KEY",
+    "description": "User API key"
+   }
+  ],
+  "additional": [
+   {
+    "key": "ZONOMI_HTTP_TIMEOUT",
+    "description": "API request timeout in seconds (Default: 30)"
+   },
+   {
+    "key": "ZONOMI_POLLING_INTERVAL",
+    "description": "Time between DNS propagation check in seconds (Default: 2)"
+   },
+   {
+    "key": "ZONOMI_PROPAGATION_TIMEOUT",
+    "description": "Maximum waiting time for DNS propagation in seconds (Default: 60)"
+   },
+   {
+    "key": "ZONOMI_TTL",
+    "description": "The TTL of the TXT record used for the DNS challenge in seconds (Default: 3600)"
+   }
+  ]
+ }
+]
