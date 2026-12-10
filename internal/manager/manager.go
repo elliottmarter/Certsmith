@@ -275,6 +275,9 @@ func (m *Manager) process(ctx context.Context, j job) {
 	}
 	fail := func(err error) {
 		msg := err.Error()
+		if hint := issuer.Explain(err, c); hint != "" {
+			msg = hint + "\n\nDetails: " + msg
+		}
 		m.Store.AddLog(c.ID, "error", "Issuance failed: %s", msg)
 		log.Printf("[%s] issuance failed: %s", c.Name, msg)
 		m.setStatus(c.ID, func(s *store.CertStatus) {
@@ -307,7 +310,8 @@ func (m *Manager) process(ctx context.Context, j job) {
 		})
 	}
 	prevLeaf, _ := m.loadLeaf(c.ID)
-	result, err := issuer.Issue(issuer.Request{Cert: c, Account: acct, DNSProfile: profile, Resolvers: res, PreviousCert: prevLeaf})
+	logf := func(level, msg string) { m.Store.AddLog(c.ID, level, "%s", msg) }
+	result, err := issuer.Issue(issuer.Request{Cert: c, Account: acct, DNSProfile: profile, Resolvers: res, PreviousCert: prevLeaf, Log: logf})
 	if err != nil {
 		fail(err)
 		return

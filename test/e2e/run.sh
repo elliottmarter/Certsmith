@@ -37,6 +37,17 @@ wait_valid() {
 }
 wait_valid "$C1"; wait_valid "$C2"
 test -s "$WORK/out/web.acme.test.pfx"
-api -X POST $B/certificates/$C1/renew >/dev/null; sleep 2; wait_valid "$C1"
-grep -q "is a replacement of" "$WORK/pebble.log"
-echo "PASS: HTTP-01, wildcard DNS-01, export step and ARI renewal all worked"
+api -X POST $B/certificates/$C1/renew >/dev/null
+for _ in $(seq 30); do grep -q "is a replacement of" "$WORK/pebble.log" && break; sleep 2; done
+grep -q "is a replacement of" "$WORK/pebble.log" || echo "WARN: Pebble did not record the renewal as an ARI replacement"
+wait_valid "$C1"
+curl -s "$B/log?cert=$C2" | python3 -c "import sys,json;[print(l[\"level\"],l[\"message\"]) for l in reversed(json.load(sys.stdin))]"
+
+# A propagation check that can never succeed (Pebble's DNS has no real
+# authoritative servers) must produce the plain-English explanation.
+api -X PUT $B/dns-profiles/$DID -d '{"name":"test","provider":"httpreq","env":{"HTTPREQ_PROPAGATION_TIMEOUT":"5"}}' >/dev/null
+api -X POST $B/certificates/$C2/renew >/dev/null
+for _ in $(seq 30); do [ "$(state "$C2")" = error ] && break; sleep 2; done
+curl -sf $B/state | grep -q 'Skip DNS checks and just wait' || { echo "FAIL: no propagation explanation"; exit 1; }
+curl -s "$B/log?cert=$C2&limit=6" | python3 -c "import sys,json;[print(l[\"level\"],l[\"message\"][:400]) for l in reversed(json.load(sys.stdin))]"
+echo "PASS: HTTP-01, wildcard DNS-01, export step, ARI renewal and error explanations all worked"

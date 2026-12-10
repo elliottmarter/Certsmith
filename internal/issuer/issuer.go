@@ -137,6 +137,8 @@ type Request struct {
 	Resolvers  []string
 	// PreviousCert, when set, is used for the ARI "replaces" field.
 	PreviousCert *x509.Certificate
+	// Log receives progress messages for the activity log (optional).
+	Log LogFunc
 }
 
 // Result is a freshly issued certificate.
@@ -153,6 +155,9 @@ type Result struct {
 // Issue obtains a certificate. It may take several minutes (DNS propagation).
 func Issue(req Request) (*Result, error) {
 	c := req.Cert
+	if req.Log == nil {
+		req.Log = func(string, string) {}
+	}
 	if len(c.Domains) == 0 {
 		return nil, errors.New("no domains configured")
 	}
@@ -219,10 +224,15 @@ func Issue(req Request) (*Result, error) {
 			}
 		}
 		err = providers.WithEnv(env, func() error {
-			prov, err := providers.New(p.Provider)
+			rawProv, err := providers.New(p.Provider)
 			if err != nil {
 				return fmt.Errorf("DNS provider %s: %w", p.Provider, err)
 			}
+			provName := p.Provider
+			if info, ok := providers.Lookup(p.Provider); ok {
+				provName = info.Name
+			}
+			prov, logged := wrapDNS(rawProv, provName, req.Log)
 			var opts []dns01.ChallengeOption
 			if len(req.Resolvers) > 0 {
 				opts = append(opts, dns01.AddRecursiveNameservers(dns01.ParseNameservers(req.Resolvers)))
@@ -230,12 +240,7 @@ func Issue(req Request) (*Result, error) {
 			if p.DisableCompletePropagation {
 				opts = append(opts, dns01.DisableAuthoritativeNssPropagationRequirement())
 			}
-			if wait := p.SkipPropagationCheckSeconds; wait > 0 {
-				opts = append(opts, dns01.WrapPreCheck(func(domain, fqdn, value string, _ dns01.PreCheckFunc) (bool, error) {
-					time.Sleep(time.Duration(wait) * time.Second)
-					return true, nil
-				}))
-			}
+			opts = append(opts, dns01.WrapPreCheck(logged.preCheck(time.Duration(p.SkipPropagationCheckSeconds)*time.Second)))
 			if err := client.Challenge.SetDNS01Provider(prov, opts...); err != nil {
 				return err
 			}
