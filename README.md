@@ -17,7 +17,7 @@ It is a single `certsmith.exe` that runs as a Windows service with a small web U
 
 ## Install
 
-1. Download `certsmith.exe` from the latest [release](../../releases) (or the artifact of the latest successful **build** workflow run).
+1. Download `certsmith.exe` from the [latest release](../../releases/latest). Every change pushed to `main` is built, tested and published as a new release automatically.
 2. **Double-click it** and accept the Windows admin prompt. Certsmith copies itself to `C:\Program Files\Certsmith\`, installs and starts the `Certsmith` service (automatic start, restarts on failure) and opens `http://127.0.0.1:8471` in your browser.
 
 Double-clicking a newer `certsmith.exe` later updates the installed copy and restarts the service. Double-clicking when it is already installed just opens the web UI.

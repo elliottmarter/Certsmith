@@ -3,7 +3,6 @@ name: build
 on:
   push:
     branches: [main]
-    tags: ['v*']
   pull_request:
 
 permissions:
@@ -44,10 +43,13 @@ jobs:
       - name: Test (Windows, includes DPAPI)
         run: go test ./...
       - name: Build
+        id: build
         shell: bash
         run: |
-          VERSION=${GITHUB_REF_NAME#v}
-          [[ "$GITHUB_REF" == refs/tags/* ]] || VERSION="0.1.0-${GITHUB_SHA::7}"
+          # Every push to main is released as 0.1.<run number>.
+          VERSION="0.1.${{ github.run_number }}"
+          [[ "$GITHUB_EVENT_NAME" == push ]] || VERSION="$VERSION-pr"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           sed -i "s/^var version = .*/var version = \"$VERSION\"/" main.go
           go build -trimpath -ldflags "-s -w" -o dist/certsmith.exe .
       - uses: actions/upload-artifact@v4
@@ -55,7 +57,14 @@ jobs:
           name: certsmith-windows-amd64
           path: dist/certsmith.exe
       - name: Release
-        if: startsWith(github.ref, 'refs/tags/v')
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
+          tag_name: v${{ steps.build.outputs.version }}
+          target_commitish: ${{ github.sha }}
+          name: Certsmith ${{ steps.build.outputs.version }}
+          generate_release_notes: true
+          make_latest: true
+          body: |
+            Download `certsmith.exe` below and double-click it. Accept the admin prompt and it installs (or updates) the Certsmith service and opens the web UI at http://127.0.0.1:8471.
           files: dist/certsmith.exe
