@@ -23,7 +23,7 @@ B=http://127.0.0.1:8471/api
 api() { curl -sf -H 'X-Certsmith: 1' -H 'Content-Type: application/json' "$@"; }
 id() { python3 -c 'import sys,json;print(json.load(sys.stdin)["id"])'; }
 AID=$(api -X POST $B/accounts -d '{"name":"Pebble","directoryUrl":"https://localhost:14000/dir","acceptTos":true}' | id)
-DID=$(api -X POST $B/dns-profiles -d '{"name":"test","provider":"httpreq","disableCompletePropagation":true,"env":{"HTTPREQ_ENDPOINT":"http://127.0.0.1:9099","HTTPREQ_POLLING_INTERVAL":"1","HTTPREQ_PROPAGATION_TIMEOUT":"30"}}' | id)
+DID=$(api -X POST $B/dns-profiles -d '{"name":"test","provider":"httpreq","skipPropagationCheckSeconds":2,"env":{"HTTPREQ_ENDPOINT":"http://127.0.0.1:9099","HTTPREQ_POLLING_INTERVAL":"1","HTTPREQ_PROPAGATION_TIMEOUT":"30"}}' | id)
 api -X PUT $B/settings -d '{"listenAddr":"127.0.0.1:8471","checkIntervalMinutes":60,"dnsResolvers":["127.0.0.1:8053"]}' >/dev/null
 C1=$(api -X POST $B/certificates -d "{\"domains\":[\"web.acme.test\",\"www.acme.test\"],\"accountId\":\"$AID\",\"keyType\":\"rsa2048\",\"enabled\":true,\"challenge\":{\"type\":\"http-01\",\"httpMode\":\"standalone\",\"httpPort\":5002},\"deploy\":[{\"type\":\"export\",\"enabled\":true,\"options\":{\"path\":\"$WORK/out\"}}]}" | id)
 C2=$(api -X POST $B/certificates -d "{\"domains\":[\"*.globex.test\",\"globex.test\"],\"accountId\":\"$AID\",\"keyType\":\"ec256\",\"enabled\":true,\"challenge\":{\"type\":\"dns-01\",\"dnsProfileId\":\"$DID\"},\"deploy\":[]}" | id)

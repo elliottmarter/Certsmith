@@ -55,6 +55,10 @@ type DNSProfile struct {
 	Env map[string]string `json:"env"`
 	// Optional per-profile propagation tuning.
 	DisableCompletePropagation bool `json:"disableCompletePropagation,omitempty"`
+	// SkipPropagationCheckSeconds > 0 skips Certsmith's own DNS lookups and just
+	// waits this long before asking the CA to validate. Useful when the local
+	// network intercepts or filters outbound DNS.
+	SkipPropagationCheckSeconds int `json:"skipPropagationCheckSeconds,omitempty"`
 }
 
 // Challenge describes how domain ownership is proven.

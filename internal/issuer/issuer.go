@@ -230,6 +230,12 @@ func Issue(req Request) (*Result, error) {
 			if p.DisableCompletePropagation {
 				opts = append(opts, dns01.DisableAuthoritativeNssPropagationRequirement())
 			}
+			if wait := p.SkipPropagationCheckSeconds; wait > 0 {
+				opts = append(opts, dns01.WrapPreCheck(func(domain, fqdn, value string, _ dns01.PreCheckFunc) (bool, error) {
+					time.Sleep(time.Duration(wait) * time.Second)
+					return true, nil
+				}))
+			}
 			if err := client.Challenge.SetDNS01Provider(prov, opts...); err != nil {
 				return err
 			}

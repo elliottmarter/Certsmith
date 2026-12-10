@@ -153,6 +153,7 @@ type dnsProfileView struct {
 	ProviderName               string          `json:"providerName"`
 	SetKeys                    map[string]bool `json:"setKeys"`
 	DisableCompletePropagation bool            `json:"disableCompletePropagation"`
+	SkipPropagationCheckSecs   int             `json:"skipPropagationCheckSeconds"`
 }
 
 type certView struct {
@@ -178,7 +179,7 @@ func (s *Server) getState(w http.ResponseWriter, r *http.Request) {
 		out["accounts"] = accts
 		profs := []dnsProfileView{}
 		for _, p := range d.DNSProfiles {
-			v := dnsProfileView{ID: p.ID, Name: p.Name, Provider: p.Provider, SetKeys: map[string]bool{}, DisableCompletePropagation: p.DisableCompletePropagation}
+			v := dnsProfileView{ID: p.ID, Name: p.Name, Provider: p.Provider, SetKeys: map[string]bool{}, DisableCompletePropagation: p.DisableCompletePropagation, SkipPropagationCheckSecs: p.SkipPropagationCheckSeconds}
 			if pi, ok := providers.Lookup(p.Provider); ok {
 				v.ProviderName = pi.Name
 			}
@@ -355,6 +356,7 @@ func (s *Server) saveDNSProfile(w http.ResponseWriter, r *http.Request) {
 		Env                        map[string]string `json:"env"` // empty value = keep existing
 		ClearKeys                  []string          `json:"clearKeys"`
 		DisableCompletePropagation bool              `json:"disableCompletePropagation"`
+		SkipPropagationCheckSecs   int               `json:"skipPropagationCheckSeconds"`
 	}
 	if err := readJSON(r, &in); err != nil {
 		writeErr(w, 400, err)
@@ -384,6 +386,10 @@ func (s *Server) saveDNSProfile(w http.ResponseWriter, r *http.Request) {
 		p.Name = strings.TrimSpace(in.Name)
 		p.Provider = in.Provider
 		p.DisableCompletePropagation = in.DisableCompletePropagation
+		if in.SkipPropagationCheckSecs < 0 || in.SkipPropagationCheckSecs > 3600 {
+			return errors.New("wait time must be between 0 and 3600 seconds")
+		}
+		p.SkipPropagationCheckSeconds = in.SkipPropagationCheckSecs
 		for k, v := range in.Env {
 			if !envKey.MatchString(k) {
 				return fmt.Errorf("invalid variable name %q", k)

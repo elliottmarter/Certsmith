@@ -303,14 +303,17 @@ async function viewDNS() {
 async function viewDNSEdit(id) {
   const cat = await providers();
   const isNew = id === 'new';
-  const p = isNew ? { name: '', provider: 'cloudflare', setKeys: {}, disableCompletePropagation: false } : state.dnsProfiles.find((x) => x.id === id);
+  const p = isNew ? { name: '', provider: 'cloudflare', setKeys: {}, disableCompletePropagation: false, skipPropagationCheckSeconds: 0 } : state.dnsProfiles.find((x) => x.id === id);
   if (!p) { $main.innerHTML = '<p class="err">Not found</p>'; return; }
   $main.innerHTML = `<h1>${isNew ? 'Add DNS credentials' : 'Edit ' + esc(p.name)}</h1><p class="sub">${cat.length} DNS providers are supported.</p>
     <div class="card">
       <div class="grid2"><div><label>Name</label><input type="text" id="pname" value="${esc(p.name)}" placeholder="e.g. Contoso – Cloudflare"></div>
       <div><label>Provider</label><select id="prov">${cat.map((x) => `<option value="${esc(x.code)}" ${x.code === p.provider ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</select></div></div>
       <div id="provFields"></div>
-      <label class="inline"><input type="checkbox" id="dcp" ${p.disableCompletePropagation ? 'checked' : ''}> Don't wait for every authoritative name server (use if validation times out on split-horizon DNS)</label>
+      <h2>If validation times out</h2>
+      <label class="inline"><input type="checkbox" id="dcp" ${p.disableCompletePropagation ? 'checked' : ''}> Don't query the provider's name servers directly; only check through normal DNS resolvers</label>
+      <label>Skip DNS checks and just wait (seconds)</label><input type="number" id="skipwait" min="0" max="3600" value="${p.skipPropagationCheckSeconds || 0}" style="max-width:140px">
+      <div class="hint">0 = check that the TXT record is visible before asking the CA (normal). If your network intercepts or filters DNS (some routers, firewalls and filtering DNS services do), these checks can fail even though the record exists. Set e.g. 30 to skip them; the CA still validates from the internet.</div>
     </div>
     <div class="bar"><button class="primary" id="save">Save</button><a class="btn" href="#/dns">Cancel</a></div>`;
   const draw = () => {
@@ -331,7 +334,7 @@ async function viewDNSEdit(id) {
     const env = {};
     document.querySelectorAll('[data-env]').forEach((i) => { if (i.value.trim()) env[i.dataset.env] = i.value.trim(); });
     try {
-      await api(isNew ? 'POST' : 'PUT', isNew ? '/dns-profiles' : '/dns-profiles/' + id, { name: val('pname'), provider: val('prov'), env, disableCompletePropagation: document.getElementById('dcp').checked });
+      await api(isNew ? 'POST' : 'PUT', isNew ? '/dns-profiles' : '/dns-profiles/' + id, { name: val('pname'), provider: val('prov'), env, disableCompletePropagation: document.getElementById('dcp').checked, skipPropagationCheckSeconds: +val('skipwait') || 0 });
       toast('Saved'); location.hash = '#/dns';
     } catch (e) { toast(e.message, true); }
   };
