@@ -17,15 +17,15 @@ It is a single `certsmith.exe` that runs as a Windows service with a small web U
 
 ## Install
 
-1. Download `certsmith.exe` from the latest [release](../../releases) or from the artifact of the latest successful **build** workflow run, and put it somewhere permanent such as `C:\Program Files\Certsmith\`.
-2. Open an **elevated** PowerShell and run:
-   ```powershell
-   & 'C:\Program Files\Certsmith\certsmith.exe' install
-   ```
-   This installs the `Certsmith` service (automatic, delayed start, restarts on failure) and starts it.
-3. Open `http://127.0.0.1:8471` on that server.
+1. Download `certsmith.exe` from the latest [release](../../releases) (or the artifact of the latest successful **build** workflow run).
+2. **Double-click it** and accept the Windows admin prompt. Certsmith copies itself to `C:\Program Files\Certsmith\`, installs and starts the `Certsmith` service (automatic start, restarts on failure) and opens `http://127.0.0.1:8471` in your browser.
 
-To try it without installing the service, run `certsmith.exe run` in an elevated console. Use `certsmith.exe uninstall` to remove the service; your data is kept.
+Double-clicking a newer `certsmith.exe` later updates the installed copy and restarts the service. Double-clicking when it is already installed just opens the web UI.
+
+From an elevated PowerShell you can also use:
+- `certsmith.exe install` to install the service from the exe's current folder,
+- `certsmith.exe uninstall` to remove the service (your data is kept),
+- `certsmith.exe run` to run in the foreground without a service (deploy steps for IIS, RDS and the certificate store need an elevated console).
 
 Data lives in `C:\ProgramData\Certsmith`:
 - `certsmith.json`: configuration and state (secrets inside are DPAPI-encrypted)
